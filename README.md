@@ -1,37 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Afelu
 
-## Getting Started
+Afelu is a multilingual AI companion designed for African users. The current
+application supports English, Amharic, Tigrinya, Swahili, Yoruba, Hausa, and
+isiZulu through an OpenAI-compatible GLM endpoint.
 
-First, run the development server:
+Brand positioning, assets and the marketplace migration plan are documented in
+[`docs/brand.md`](docs/brand.md).
+
+The separate marketplace is branded as **Afelu Workflows**. Set
+`NEXT_PUBLIC_WORKFLOWS_URL` to its deployment URL; `/workflows` redirects there.
+
+## Local development
+
+Use Node.js 20 or newer, then:
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Required AI variables:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```dotenv
+ALIBABA_API_KEY=
+ALIBABA_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+GLM_MODEL=glm-5.2
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## EthioLLM enrichment
 
-## Learn More
+EthioLLM is an optional, server-only linguistic pre-pass for Amharic and
+Tigrinya messages. GLM remains the response generator. The pre-pass is skipped
+for other languages and falls back to GLM on configuration errors, invalid
+responses, upstream errors, or requests lasting more than four seconds.
 
-To learn more about Next.js, take a look at the following resources:
+Configure an OpenAI-compatible deployed inference endpoint:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```dotenv
+HUGGINGFACE_API_KEY=
+ETHIO_LLM_ENDPOINT=https://your-endpoint.example/v1
+ETHIO_MODEL=EthioNLP/EthioLLM-L
+ETHIO_ENABLED=true
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`ETHIO_LLM_ENDPOINT` must expose `POST /chat/completions`. The public Hugging
+Face fill-mask endpoint is not used because it does not produce reliable
+structured NER and sentiment output.
 
-## Deploy on Vercel
+To disable enrichment immediately without changing code:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```dotenv
+ETHIO_ENABLED=false
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-"# afelu-app" 
+## Verification
+
+```bash
+npm run lint
+npm run build
+```
+
+The chat API is `POST /api/chat` and returns an SSE stream. Its first event
+contains non-sensitive metadata indicating whether enrichment was `used`,
+`skipped`, or `unavailable`, followed by response deltas and `[DONE]`.
+
+Authentication, subscription tiers, and durable cross-instance rate limiting
+are not enabled yet. Before a high-traffic production launch, replace the
+in-memory limiter with Redis or another shared store.

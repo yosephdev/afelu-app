@@ -1,0 +1,173 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans), var(--font-ethiopic), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --radius-sm: calc(var(--radius) * 0.7);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) * 1.35);
+  --radius-xl: calc(var(--radius) * 1.8);
+  --radius-2xl: calc(var(--radius) * 2.4);
+}
+
+:root {
+  --background: oklch(0.985 0.006 155);
+  --foreground: oklch(0.24 0.03 164);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.24 0.03 164);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.24 0.03 164);
+  --primary: oklch(0.34 0.087 165);
+  --primary-foreground: oklch(0.99 0.005 155);
+  --secondary: oklch(0.95 0.02 157);
+  --secondary-foreground: oklch(0.28 0.06 164);
+  --muted: oklch(0.96 0.01 155);
+  --muted-foreground: oklch(0.52 0.03 165);
+  --accent: oklch(0.92 0.045 158);
+  --accent-foreground: oklch(0.28 0.07 164);
+  --destructive: oklch(0.58 0.22 27);
+  --border: oklch(0.89 0.018 155);
+  --input: oklch(0.89 0.018 155);
+  --ring: oklch(0.53 0.11 162);
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  button,
+  a,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.landing-shell {
+  background:
+    radial-gradient(circle at 82% 18%, rgba(251, 191, 36, 0.17), transparent 26rem),
+    radial-gradient(circle at 10% 72%, rgba(16, 185, 129, 0.14), transparent 30rem),
+    linear-gradient(145deg, #f7fbf5 0%, #edf7ee 48%, #faf7ed 100%);
+}
+
+.landing-shell::before {
+  position: fixed;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  opacity: 0.3;
+  background-image: radial-gradient(rgba(6, 78, 59, 0.2) 0.7px, transparent 0.7px);
+  background-size: 20px 20px;
+  mask-image: linear-gradient(to bottom, black, transparent 80%);
+}
+
+.hero-orbit {
+  position: absolute;
+  inset: -4rem;
+  border: 1px solid rgba(6, 78, 59, 0.08);
+  border-radius: 9999px;
+}
+
+.hero-orbit::before,
+.hero-orbit::after {
+  position: absolute;
+  content: "";
+  border-radius: 9999px;
+}
+
+.hero-orbit::before {
+  inset: 3rem;
+  border: 1px dashed rgba(6, 78, 59, 0.1);
+}
+
+.hero-orbit::after {
+  width: 0.8rem;
+  height: 0.8rem;
+  right: 2rem;
+  top: 28%;
+  background: #fbbf24;
+  box-shadow: 0 0 0 8px rgba(251, 191, 36, 0.13);
+}
+
+.chat-backdrop {
+  background:
+    radial-gradient(circle at 10% 10%, rgba(16, 185, 129, 0.09), transparent 28rem),
+    linear-gradient(180deg, #f6faf5, #eef4ed);
+}
+
+.message-markdown {
+  line-height: 1.7;
+}
+
+.message-markdown > * + * {
+  margin-top: 0.75rem;
+}
+
+.message-markdown ul,
+.message-markdown ol {
+  padding-left: 1.25rem;
+}
+
+.message-markdown ul {
+  list-style: disc;
+}
+
+.message-markdown ol {
+  list-style: decimal;
+}
+
+.message-markdown pre {
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  background: #082f2a;
+  padding: 0.9rem;
+  color: #ecfdf5;
+}
+
+.message-markdown code:not(pre code) {
+  border-radius: 0.35rem;
+  background: rgba(6, 78, 59, 0.08);
+  padding: 0.1rem 0.3rem;
+  font-size: 0.9em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
