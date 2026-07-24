@@ -1,0 +1,40 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "afelu-companion",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-07-24",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "afelu-companion"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "afelu.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.afelu.com",
+      "custom_domain": true
+    }
+  ],
+  "vars": {
+    "ALIBABA_BASE_URL": "https://ws-bmsnvudzaxsf6fr1.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+    "GLM_MODEL": "glm-5.2",
+    "ETHIO_ENABLED": "false",
+    "NEXTAUTH_URL": "https://afelu.com",
+    "NEXT_PUBLIC_WORKFLOWS_URL": "https://workflows.afelu.com"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

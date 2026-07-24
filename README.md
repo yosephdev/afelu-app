@@ -54,6 +54,20 @@ To disable enrichment immediately without changing code:
 ETHIO_ENABLED=false
 ```
 
+## Cloudflare deployment
+
+The companion is configured for Cloudflare Workers through the official
+OpenNext adapter.
+
+```bash
+npm run preview
+npm run deploy
+```
+
+Set `ALIBABA_API_KEY` as a Cloudflare Worker secret. Keep
+`ETHIO_ENABLED=false` until `ETHIO_LLM_ENDPOINT` is a real OpenAI-compatible
+endpoint, then add that endpoint as a Worker secret and enable the integration.
+
 ## Verification
 
 ```bash
