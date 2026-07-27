@@ -39,6 +39,12 @@ It must remain simple enough to work as a 16-pixel browser icon.
 
 - `/public/brand/afelu-mark.svg` — standalone symbol
 - `/public/brand/afelu-logo.svg` — horizontal logo
+- `/public/brand/exports/afelu-mark-transparent-1024.png` — transparent
+  high-resolution standalone mark
+- `/public/brand/exports/afelu-mark-transparent-512.png` — transparent social
+  and directory avatar
+- `/public/brand/exports/afelu-mark-producthunt-240.png` — Product Hunt
+  thumbnail on the warm cream brand background
 - `/app/icon.tsx` — browser/app icon
 - `/app/apple-icon.tsx` — iOS home-screen icon
 - `/app/opengraph-image.tsx` — social sharing image

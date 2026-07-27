@@ -21,6 +21,7 @@
 /build
 /.open-next
 /.wrangler
+/.tmp
 
 # cloudflare local secrets
 .dev.vars*
