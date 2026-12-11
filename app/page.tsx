@@ -193,6 +193,13 @@ export default function Home() {
             creator: {
               '@type': 'Organization',
               name: 'Yoseph Studios',
+              url: 'https://www.yoseph.dev',
+              founder: {
+                '@type': 'Person',
+                '@id': 'https://www.yoseph.dev/#person',
+                name: 'Yoseph Berhane Gebremedhin',
+                url: 'https://www.yoseph.dev',
+              },
             },
           }).replace(/</g, '\\u003c'),
         }}

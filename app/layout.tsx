@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   description: brand.description,
   applicationName: brand.name,
-  authors: [{ name: 'Yoseph Studios', url: 'https://yoseph.dev' }],
+  authors: [{ name: 'Yoseph Berhane Gebremedhin', url: 'https://www.yoseph.dev' }],
   creator: 'Yoseph Studios',
   publisher: 'Yoseph Studios',
   category: 'technology',
