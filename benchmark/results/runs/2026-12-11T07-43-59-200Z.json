@@ -1,0 +1,534 @@
+{
+  "benchmarkVersion": "0.2.0",
+  "generatedAt": "2026-12-11T07:43:59.200Z",
+  "itemCount": 41,
+  "reviewedItems": 0,
+  "judge": null,
+  "languages": [
+    {
+      "code": "am",
+      "name": "Amharic"
+    },
+    {
+      "code": "ti",
+      "name": "Tigrinya"
+    }
+  ],
+  "models": [
+    {
+      "id": "afelu",
+      "label": "Afelu",
+      "model": null,
+      "overall": 0.934,
+      "byLanguage": {
+        "am": 0.929,
+        "ti": 0.938
+      },
+      "byType": {
+        "mcq": 1,
+        "translate": 0.817,
+        "open": null
+      },
+      "runAt": "2026-12-11T07:43:59.200Z",
+      "scoredItems": 33,
+      "errors": 0
+    },
+    {
+      "id": "gemma-4",
+      "label": "Gemma 4 26B (thinking)",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "overall": 0.925,
+      "byLanguage": {
+        "am": 0.886,
+        "ti": 0.963
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.879,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    },
+    {
+      "id": "gemma-4-fast",
+      "label": "Gemma 4 26B (no thinking)",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "overall": 0.861,
+      "byLanguage": {
+        "am": 0.861,
+        "ti": 0.86
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.7,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    },
+    {
+      "id": "sea-lion",
+      "label": "Gemma SEA-LION v4 27B",
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "overall": 0.734,
+      "byLanguage": {
+        "am": 0.778,
+        "ti": 0.69
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.349,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    },
+    {
+      "id": "llama-4-scout",
+      "label": "Llama 4 Scout 17B",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "overall": 0.577,
+      "byLanguage": {
+        "am": 0.614,
+        "ti": 0.54
+      },
+      "byType": {
+        "mcq": 0.619,
+        "translate": 0.501,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    }
+  ],
+  "responses": [
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ለእርዳታህ በጣም አመሰግናለሁ።",
+      "scriptOk": true,
+      "score": 0.943
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ገበያው በማለዳ ይከፈታል።",
+      "scriptOk": true,
+      "score": 0.434
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እናቴ ቤት ውስጥ ናት።",
+      "scriptOk": true,
+      "score": 0.489
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ይህ ስንት ነው?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "የኢትዮጵያ የቡና ሥነ ሥርዓት የኢትዮጵያውያን ማህበራዊ ሕይወት፣ የእንግዳ ተቀባይነት እና የባህል መገለጫ ነው። ሥነ ሥርዓቱ የሚከተሉትን ዋና ዋና ደረጃዎች ይይዛል፦\n\n1.  **መቁላት፦** ጥሬ የቡና ፍሬዎች ታጥበው በድስት (መቅላጫ) ላይ ይቆላሉ። ቡናው ሲቆላ የሚወጣው መዓዛ ለታዳሚዎች እንዲሸትና እንዲደሰቱ ይደረጋል።\n2.  **መፍጨት፦** የተቆላው ቡና በሙጫ ወይም በዘነዘና አማካኝነት finely ይፈጫል።\n3.  **መቀቀል፦** የተፈጨው ቡና በጀበና (የሸክላ ማሰሮ) ውስጥ ውሃ ተጨምሮበት ይፈላል።\n4.  **አቀራረብ፦** ቡናው በሦስት ዙር ይቀርባል። እነሱም፦\n    *   **አቦል፦** የመጀመሪያው እና ጠንካራው ቡና።\n    *   **ቶና፦** ሁለተኛው ዙር።\n    *   **በረካ፦** ሦስተኛው እና የመጨረሻው ዙር።\n\nበሥነ ሥርዓቱ ወቅት እንደ ፋንድያ፣ ቆሎ ወይም ዳቦ ያሉ መክሰስ ዓይነቶች አብረው ይቀርባሉ። ይህ ሥነ ሥርዓት ሰዎች ተሰባስበው እንዲወያዩ፣ እንዲቀራረቡ እና ጊዜያቸውን በደስታ እንዲያሳልፉ ትልቅ ዕድል ይሰጣል።",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ጤፍ ለኢትዮጵያ አስፈላጊ የሆነባቸው ሶስት ዋና ዋና ምክንያቶች የሚከተሉት ናቸው፦\n\n1. **የተመጣጠነ ምግብ ምንጭ፦** ጤፍ ከፍተኛ የሆነ የብረት (iron)፣ የካልሲየም፣ የፕሮቲን እና የፋይበር ንጥረ ነገሮችን የያዘ በመሆኑ ለሰውነት ጤና፣ ለዕድገት እና ለበሽታ መከላከል እጅግ ጠቃሚ ነው።\n2. **የባህል እና የኢኮኖሚ መሰረት፦** ጤፍ የኢትዮጵያ ዋና የምግብ መሰረት የሆነው እንጀራ የሚዘጋጅበት ዋነኛው እህል ነው። ይህም ለብዙ አርሶ አደሮች የኑሮ መሰረት እና ለሀገሪቱ የባህል መገለጫ ነው።\n3. **ዓለም አቀፍ ተፈላጊነት፦** ጤፍ ግሉተን (gluten) የሌለው በመሆኑ በዓለም አቀፍ ደረጃ ለጤና ተስማሚ ምግብ (superfood) ተደርጎ ስለሚወሰድ፣ ለኢትዮጵያ ትልቅ የውጭ ምንዛሬ የሚያስገኝ የኢኮኖሚ ዕድል ነው።",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "አዲስ አበባ የኢትዮጵያ ዋና ከተማና የሀገሪቱ የፖለቲካ፣ የኢኮኖሚና የባህል ማዕከል ናት። ከተማዋ በዓለም አቀፍ ደረጃ ከፍተኛ የዲፕሎማሲ ሚና ያላት ሲሆን፣ የአፍሪካ ህብረት (African Union) እና የተባበሩት መንግስታት የኢኮኖሚ ኮሚሽን (UNECA) ዋና መሥሪያ ቤቶች እዚህ ይገኛሉ።\n\nከተማዋ የተለያዩ ብሔሮች፣ ቋንቋዎችና ባህሎች የሚገናኙባት፣ ዘመናዊነትና ታሪካዊ ቅርሶች ጎን ለጎን የሚገኙባት ውብ ከተማ ናት።",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "am",
+      "item": "am-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ሰላም! ለፈተና ውጤታማ በሆነ መንገድ ለመዘጋጀት የሚረዱ ሶስት ጠቃሚ ምክሮች እነሆ፦\n\n1. **የጥናት ፕሮግራም ማውጣት፦** ሁሉንም ትምህርቶች በጊዜ ለመከፋፈል እና በዝርዝር ለመከታተል የጥናት ሰሌዳ ማውጣት በጣም አስፈላጊ ነው። ይህም በድንገት ሳይጨናነቁ በዝግታና በጥልቀት እንዲያጠኑ ይረዳዎታል።\n\n2. **ተግባራዊ ልምምድ ማድረግ፦** ትምህርቱን በንባብ ብቻ ሳይወሰኑ፣ የቀድሞ የፈተና ጥያቄዎችን በመስራት እና ዋና ዋና ነጥቦችን በማጠቃለል እራስዎን ይፈትኑ። ይህ የፈተናውን አይነት ለመረዳትና በራስ መተማመን እንዲኖርዎት ያደርጋል።\n\n3. **በቂ እረፍት እና ጤናማ አመጋገብ፦** አእምሮዎ በደንብ እንዲሰራ በቂ እንቅልፍ ማግኘት እና ጤናማ ምግቦችን መመገብዎን ያረጋግጡ። እንቅልፍ ማጣት ትኩረትዎን እንዲያጡ ሊያደርግ ስለሚችል፣ በፈተና ወቅት በቂ እረፍት ማድረግ ወሳኝ ነው።\n\nመልካም እድል!",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-mcq-11",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ብጣዕሚ የቐንየለይ።",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣበይ እዩ ዕዳጋ?",
+      "scriptOk": true,
+      "score": 0.276
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣደይ ኣብ ገዛ እያ።",
+      "scriptOk": true,
+      "score": 0.668
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እዚ ክንደይ እዩ?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "ስርዓት ቡና ንባዕሉ ዓቢ ባህላዊ ኣሰታምቲ ኮይኑ ኣብ ኤርትራን ኢትዮጵያን ዓቢ ቦታ ኣለዎ እዩ። ብሓጺሩ ከምዚአዊ ይፍጸም፦\n\n1. **መጽባሕን መቁላእን፦** መጀመሪያ፡ ቡና ይጽባሕ፡ ድሕሪኡ ድማ ኣብ መቐላ (pan) ይቑላዕ።\n2. **መዓርፋ፦** እቲ ዕጥን ቡና ናብ ኣከባቢ ብምፍሳስ ሰባት ብመዓርፉ ይተንፈሱ።\n3. **መፍርሕ፦** እቲ ዝተቁላዐ ቡና ብመፍርሕ (mortar and pestle) ይፍርሕ።\n4. **መፍለቕ፦** እቲ ዝተፍረሐ ቡና ኣብ ጀበና ይፍለቕ።\n5. **መቅረብ፦** ቡና ብሰለስተ ዙር ይቐርብ፦ **ኣቦል** (ቀዳማይ)፣ **ቶና** (ካልኣይ)፣ ከምኡውን **በረካ** (ሳልሳይ)።",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ንሓደ ንእሽቶ ድኳን ክኸፍት ዝደሊ ሰብ፡ እዞም ዝስዕቡ ሰለስተ ኣገደስቲ ምኽርታት ክሕግዙዎ ይኽእሉ እዮም፦\n\n1. **ምቹእ ቦታን ምርምር ዕዳጋን፦** እቲ ድኳን ዝከፈቱሉ ቦታ ንዓቕሊን ኣድላዪነትን ዓዲ (community) ዘለዎ ክኸውን ኣለዮ። ሰባት ም ዝመጹ ዝተመቸ ቦታ ምርጫ ንስራሕ ዕብየት ኣገዳሲ እዩ።\n2. **ዝርዝር ናይ ፋይናንስ መደብ፦** ንመጀመሪያ ስራሕ ዘድልዩ ካፒታል፣ ንቤት ኪራይ፣ ንዕቃትን ንተወሳኺ ወጪታትን ዘጠቓልል ዝርዝር መደብ ክህልዎ ኣለዮ። ብዘይ ጥንቃቐ ኣገባብ ገንዘብ ምጥቃም ንስራሕ ክሰናክል ይኽእል እዩ።\n3. **ጽቡቕ ኣገልግሎትን ጥራትን፦** ደንበኛታት ክትመጹ ዝኽእሉ እቲ ዘቕርቦ ዕቃ ጥራቱን፣ ኣገዳሲ ድማ ጽቡቕ ኣገባብ (customer service) ምሃብ እዩ። ጽቡቕ ዝኾነ ዝምድና ምስ ደንበኛታት ምፍጣር ንድኳን ዕብየት ይህቦ።\n\nመልካም ዕድል ይሓዝለዎ!",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ኣስመራ፡ ዋና ከተማ ኤርትራ ኮይና፡ ብባህላዊ ቅርጽታታን ታሪኽን ዝፍለጥ ናት እያ። ብዛዕባ እታ ከተማ ክልተ ኣገደስቲ ነጥብታት፦\n\n* **ዓለምለኻዊ ውርስ፦** ኣስመራ ብባህላዊ ኣርክቴክቸርኣ (ፍሉይ ናይ 'Art Deco' ህንጻታት) ብሰንኪ ዩኔስኮ (UNESCO) ከም ዓለምለኻዊ ውርስ ተመዝጊባ ኣላ።\n* **ባህላዊ ኣዘቅዓት፦** እታ ከተማ ጽሩይ፣ ሰላማዊን ብዙሓት ባህልታት ዝሓዘትን ዝተፈላለየ ሃይማኖታት ዝነብሩኣን ከተማ እያ።\n\nፍሉያት ህንጻታት ከም 'Fiat Tagliero' ዝባህሉ ኣብ ከተማ እዛ ይርከቡ።",
+      "score": null
+    },
+    {
+      "model": "afelu",
+      "language": "ti",
+      "item": "ti-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ሰላም! ንሓደ ተመሃራይ ንፈተና ብውጽኢታዊ ኣገባብ ክዳሎ ክኽእል ሰለስተ ኣገዳሲ ምኽርታት እዞም ዝስዕቡ እዮም፦\n\n1. **ናይ መደብ ኣሰራርሓ (Study Schedule) ክትፈጥር፦** ኩሉ ናይ ትምህርቲ ትምህርትታትካ ብዝርዝር ኣቐዲምካ ኣዳልው፣ ንመዓልቲ ወይ ንሰዓት ኣከፋፍሎ። እዚ ንግዜኻ ብውጽኢታዊ ኣገባብ ክትጥቀመሉን ንነፍስኻ ንምዕናፍን ይሕግዘካ እዩ።\n\n2. **ብንጥፈታዊ ኣገባብ ተማሂር፦** ንዘንተብካዮ ትምህርቲ ብራስኻ ክትገልጾ ወይ ናይ ምጥቃዕ ሕቶታት (practice questions) ክትፈትሽ ፈትሂ፣ ንዝርድዳእካ ነገር ንምርዳእ ክትጥቀመሉ ኣለካ። እዚ እቲ ዝተማሂርካዮ ነገር ኣብ ኣእምሮኻ ንክጸንሕ ይሕግዘካ እዩ።\n\n3. **ዕረፍትን ጥዑም ድቃስን፦** ንፈተና ክትዳሎ ከለኻ ንጥዑም ድቃስን ንጥዑም ምግቢን ኣሰናድቕ። ኣዝዮም ብዙሕ ከም ዘትሰልቸኻ ኣይትፍትን፣ ምኽንያቱ ንሓሳብካ ንምሕያዝን ንኣእምሮኻ ንምዕናፍን ዕረፍቲ ኣድላዪ እዩ።\n\nበርታዕ!",
+      "score": null
+    }
+  ]
+}

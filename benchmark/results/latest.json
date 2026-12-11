@@ -1,16 +1,109 @@
 {
-  "benchmarkVersion": "0.1.0",
-  "generatedAt": null,
-  "itemCount": 48,
+  "benchmarkVersion": "0.2.0",
+  "generatedAt": "2026-12-11T07:43:59.200Z",
+  "itemCount": 41,
   "reviewedItems": 0,
   "judge": null,
   "languages": [
-    { "code": "am", "name": "Amharic" },
-    { "code": "ha", "name": "Hausa" },
-    { "code": "sw", "name": "Swahili" },
-    { "code": "ti", "name": "Tigrinya" },
-    { "code": "yo", "name": "Yoruba" },
-    { "code": "zu", "name": "isiZulu" }
+    {
+      "code": "am",
+      "name": "Amharic"
+    },
+    {
+      "code": "ti",
+      "name": "Tigrinya"
+    }
   ],
-  "models": []
+  "models": [
+    {
+      "id": "afelu",
+      "label": "Afelu",
+      "model": null,
+      "overall": 0.934,
+      "byLanguage": {
+        "am": 0.929,
+        "ti": 0.938
+      },
+      "byType": {
+        "mcq": 1,
+        "translate": 0.817,
+        "open": null
+      },
+      "runAt": "2026-12-11T07:43:59.200Z",
+      "scoredItems": 33,
+      "errors": 0
+    },
+    {
+      "id": "gemma-4",
+      "label": "Gemma 4 26B (thinking)",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "overall": 0.925,
+      "byLanguage": {
+        "am": 0.886,
+        "ti": 0.963
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.879,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    },
+    {
+      "id": "gemma-4-fast",
+      "label": "Gemma 4 26B (no thinking)",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "overall": 0.861,
+      "byLanguage": {
+        "am": 0.861,
+        "ti": 0.86
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.7,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    },
+    {
+      "id": "sea-lion",
+      "label": "Gemma SEA-LION v4 27B",
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "overall": 0.734,
+      "byLanguage": {
+        "am": 0.778,
+        "ti": 0.69
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.349,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    },
+    {
+      "id": "llama-4-scout",
+      "label": "Llama 4 Scout 17B",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "overall": 0.577,
+      "byLanguage": {
+        "am": 0.614,
+        "ti": 0.54
+      },
+      "byType": {
+        "mcq": 0.619,
+        "translate": 0.501,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0,
+      "runAt": "2026-12-11T07:29:37.414Z"
+    }
+  ]
 }

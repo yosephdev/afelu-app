@@ -2,9 +2,9 @@ export const brand = {
   name: 'Afelu',
   legalName: 'Afelu by Yoseph Studios',
   tagline: 'AI that speaks your language.',
-  descriptor: 'Africa’s multilingual AI companion.',
+  descriptor: 'The AI companion for Tigrinya and Amharic.',
   description:
-    'A warm, multilingual AI companion for African voices, questions and ideas.',
+    'A free AI companion for Tigrinya and Amharic speakers, built on open-source models.',
   url: 'https://afelu.com',
   colors: {
     emerald: '#073D32',

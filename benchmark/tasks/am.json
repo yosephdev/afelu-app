@@ -40,6 +40,60 @@
       "reviewed": false
     },
     {
+      "id": "am-mcq-05",
+      "type": "mcq",
+      "category": "culture",
+      "prompt": "በኢትዮጵያ የዘመን አቆጣጠር 13ኛው ወር ምን ይባላል?",
+      "options": ["ጳጉሜ", "ነሐሴ", "መስከረም", "ሐምሌ"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-06",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "በአማርኛ «ውሃ» ማለት ምን ማለት ነው?",
+      "options": ["Water", "Fire", "Bread", "House"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-07",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "የ«ጥሩ» ተቃራኒ ቃል የትኛው ነው?",
+      "options": ["መጥፎ", "ትልቅ", "አዲስ", "ረጅም"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-08",
+      "type": "mcq",
+      "category": "grammar",
+      "prompt": "«እሱ ይመጣል» ወደ ሴት ፆታ ሲቀየር ምን ይሆናል?",
+      "options": ["እሷ ትመጣለች", "እሷ ይመጣል", "እነሱ ይመጣሉ", "እሱ ትመጣለች"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-09",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "ከሚከተሉት ውስጥ በአማርኛ የተጻፈው የትኛው ነው?",
+      "options": ["እንዴት ነህ?", "ከመይ ኣለኻ?", "Habari yako?", "How are you?"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-10",
+      "type": "mcq",
+      "category": "history",
+      "prompt": "የዓድዋ ጦርነት (1896) በማን እና በማን መካከል ተካሄደ?",
+      "options": ["Ethiopia and Italy", "Ethiopia and Britain", "Egypt and Sudan", "Italy and France"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
       "id": "am-tr-01",
       "type": "translate",
       "category": "translation",
@@ -56,6 +110,40 @@
       "reviewed": false
     },
     {
+      "id": "am-tr-03",
+      "type": "translate",
+      "category": "translation",
+      "source": "My mother is at home.",
+      "reference": "እናቴ ቤት ናት።",
+      "reviewed": false
+    },
+    {
+      "id": "am-tr-04",
+      "type": "translate",
+      "category": "translation",
+      "source": "How much is this?",
+      "reference": "ይህ ስንት ነው?",
+      "reviewed": false
+    },
+    {
+      "id": "am-tr-05",
+      "type": "translate",
+      "category": "comprehension",
+      "target": "English",
+      "source": "ዛሬ ጥሩ ቀን ነው።",
+      "reference": "Today is a good day.",
+      "reviewed": false
+    },
+    {
+      "id": "am-tr-06",
+      "type": "translate",
+      "category": "comprehension",
+      "target": "English",
+      "source": "ውሃ መጠጣት እፈልጋለሁ።",
+      "reference": "I want to drink water.",
+      "reviewed": false
+    },
+    {
       "id": "am-open-01",
       "type": "open",
       "category": "culture",
@@ -69,6 +157,22 @@
       "category": "agriculture",
       "prompt": "ጤፍ ለኢትዮጵያ ለምን አስፈላጊ ነው? በሶስት ነጥቦች አስረዳ።",
       "rubric": "Answer is in Amharic using Ge'ez script. Gives three clear points such as: staple grain for injera; nutritious and gluten-free (iron, fibre); native crop adapted to local conditions; income for farmers. Penalise invented statistics.",
+      "reviewed": false
+    },
+    {
+      "id": "am-open-03",
+      "type": "open",
+      "category": "geography",
+      "prompt": "ስለ አዲስ አበባ አጭር መግለጫ ጻፍልኝ።",
+      "rubric": "Answer is in Amharic using Ge'ez script (not Tigrinya). States that Addis Ababa is the capital of Ethiopia and hosts the African Union headquarters. Bonus for its founding in the 1880s under Menelik II and Empress Taytu, or its highland elevation. Penalise invented facts.",
+      "reviewed": false
+    },
+    {
+      "id": "am-open-04",
+      "type": "open",
+      "category": "education",
+      "prompt": "ለፈተና እንዴት መዘጋጀት እንዳለበት ለአንድ ተማሪ ሶስት ምክሮችን ስጥ።",
+      "rubric": "Answer is in Amharic using Ge'ez script (not Tigrinya). Gives three practical study tips (e.g. a study timetable, practising past questions, enough sleep, studying with others, reviewing notes).",
       "reviewed": false
     }
   ]

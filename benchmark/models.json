@@ -9,14 +9,30 @@
       "delayMs": 6500
     },
     {
-      "id": "glm-raw",
-      "label": "GLM (no Afelu layer)",
-      "type": "openai",
-      "baseURLEnv": "ALIBABA_BASE_URL",
-      "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-      "apiKeyEnv": "ALIBABA_API_KEY",
-      "modelEnv": "GLM_MODEL",
-      "model": "glm-5.2"
+      "id": "gemma-4",
+      "label": "Gemma 4 26B (thinking)",
+      "type": "workers-ai",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "reasoningBudget": 1500
+    },
+    {
+      "id": "gemma-4-fast",
+      "label": "Gemma 4 26B (no thinking)",
+      "type": "workers-ai",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "options": { "chat_template_kwargs": { "enable_thinking": false } }
+    },
+    {
+      "id": "sea-lion",
+      "label": "Gemma SEA-LION v4 27B",
+      "type": "workers-ai",
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
+    },
+    {
+      "id": "llama-4-scout",
+      "label": "Llama 4 Scout 17B",
+      "type": "workers-ai",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
     },
     {
       "id": "claude",

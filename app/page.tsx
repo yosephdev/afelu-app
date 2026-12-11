@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import {
   ArrowRight,
+  BarChart3,
+  HeartHandshake,
   Languages,
   MessageCircleMore,
   ShieldCheck,
@@ -10,7 +12,25 @@ import {
 import { AfeluLogo, AfeluMark } from '@/components/brand/afelu-logo';
 import { brand } from '@/lib/brand';
 
-const languages = ['አማርኛ', 'ትግርኛ', 'Kiswahili', 'Yorùbá', 'Hausa', 'isiZulu'];
+const languages = ['ትግርኛ', 'አማርኛ', 'English'];
+
+const pillars = [
+  {
+    icon: Languages,
+    title: 'Tigrinya first, not an afterthought',
+    body: 'Most AI tools answer Tigrinya in Amharic or broken text. Afelu is tuned to keep the two languages apart and to answer in the one you wrote in.',
+  },
+  {
+    icon: HeartHandshake,
+    title: 'Free and open',
+    body: 'Afelu runs on open-weight AI models, so it is free to use and no sign-up is needed.',
+  },
+  {
+    icon: BarChart3,
+    title: 'Measured in public',
+    body: 'We test Afelu and other AI models on the same Tigrinya and Amharic questions and publish the scores, the questions and the code.',
+  },
+];
 
 export default function Home() {
   return (
@@ -18,6 +38,12 @@ export default function Home() {
       <nav className="relative z-10 mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6 lg:px-8">
         <AfeluLogo />
         <div className="flex items-center gap-2">
+          <Link
+            href="/leaderboard"
+            className="hidden rounded-full px-4 py-2.5 text-sm font-semibold text-emerald-800 transition hover:bg-white/60 sm:inline-flex"
+          >
+            Benchmark
+          </Link>
           <Link
             href="/workflows"
             className="hidden rounded-full px-4 py-2.5 text-sm font-semibold text-emerald-800 transition hover:bg-white/60 sm:inline-flex"
@@ -37,7 +63,7 @@ export default function Home() {
         <div className="max-w-2xl">
           <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-emerald-900/10 bg-white/65 px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-emerald-900 shadow-sm backdrop-blur">
             <Sparkles className="size-3.5 text-amber-500" />
-            AI that speaks your language
+            ትግርኛ · አማርኛ · AI
           </div>
           <h1 className="text-balance text-5xl font-semibold leading-[0.98] tracking-[-0.055em] text-emerald-950 sm:text-6xl lg:text-7xl">
             Local language.
@@ -45,8 +71,9 @@ export default function Home() {
             <span className="text-emerald-700">World of knowledge.</span>
           </h1>
           <p className="mt-7 max-w-xl text-pretty text-lg leading-8 text-slate-600">
-            Afelu is a thoughtful AI companion designed for African voices, questions,
-            and ideas—from everyday learning to ambitious work.
+            Afelu is an AI companion for Tigrinya and Amharic speakers, at home and
+            across the diaspora. Ask questions, learn, write and build in your own
+            language.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -109,6 +136,30 @@ export default function Home() {
               </span>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-20 lg:px-8">
+        <div className="grid gap-4 md:grid-cols-3">
+          {pillars.map(({ icon: Icon, title, body }) => (
+            <div
+              key={title}
+              className="rounded-3xl border border-white/80 bg-white/65 p-6 shadow-sm backdrop-blur"
+            >
+              <Icon className="size-5 text-emerald-700" />
+              <h2 className="mt-4 font-semibold text-emerald-950">{title}</h2>
+              <p className="mt-2 text-sm leading-6 text-slate-600">{body}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-6 text-center">
+          <Link
+            href="/leaderboard"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-800 hover:underline"
+          >
+            See the Tigrinya and Amharic benchmark
+            <ArrowRight className="size-3.5" />
+          </Link>
         </div>
       </section>
 

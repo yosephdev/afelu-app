@@ -1,12 +1,4 @@
-export const LANGUAGES = [
-  'English',
-  'Yoruba',
-  'Hausa',
-  'Swahili',
-  'Tigrinya',
-  'Amharic',
-  'isiZulu',
-] as const;
+export const LANGUAGES = ['Tigrinya', 'Amharic', 'English'] as const;
 
 export type Language = (typeof LANGUAGES)[number];
 export type LanguagePreference = Language | 'Auto';
@@ -28,11 +20,7 @@ export const LANGUAGE_OPTIONS: {
   shortLabel: string;
 }[] = [
   { value: 'Auto', label: 'Auto-detect', shortLabel: 'Auto' },
-  { value: 'English', label: 'English', shortLabel: 'EN' },
-  { value: 'Amharic', label: 'አማርኛ', shortLabel: 'አማ' },
   { value: 'Tigrinya', label: 'ትግርኛ', shortLabel: 'ትግ' },
-  { value: 'Swahili', label: 'Kiswahili', shortLabel: 'SW' },
-  { value: 'Yoruba', label: 'Yorùbá', shortLabel: 'YO' },
-  { value: 'Hausa', label: 'Hausa', shortLabel: 'HA' },
-  { value: 'isiZulu', label: 'isiZulu', shortLabel: 'ZU' },
+  { value: 'Amharic', label: 'አማርኛ', shortLabel: 'አማ' },
+  { value: 'English', label: 'English', shortLabel: 'EN' },
 ];

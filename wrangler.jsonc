@@ -27,10 +27,13 @@
       "custom_domain": true
     }
   ],
+  // Free, open-weight models on Cloudflare Workers AI (no API key needed).
+  "ai": {
+    "binding": "AI",
+    "remote": true
+  },
   "vars": {
-    "ALIBABA_BASE_URL": "https://ws-bmsnvudzaxsf6fr1.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
-    "GLM_MODEL": "glm-5.2",
-    "ETHIO_ENABLED": "false",
+    "AI_MODEL": "@cf/google/gemma-4-26b-a4b-it",
     "NEXTAUTH_URL": "https://afelu.com",
     "NEXT_PUBLIC_WORKFLOWS_URL": "https://workflows.afelu.com"
   },

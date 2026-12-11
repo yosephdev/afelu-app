@@ -6,9 +6,9 @@ import { AfeluLogo } from '@/components/brand/afelu-logo';
 import results from '@/benchmark/results/latest.json';
 
 export const metadata: Metadata = {
-  title: 'African Language Benchmark',
+  title: 'Tigrinya & Amharic AI Benchmark',
   description:
-    'An open benchmark comparing Afelu with leading AI models in Amharic, Tigrinya, Swahili, Yoruba, Hausa and isiZulu.',
+    'An open benchmark comparing how well Afelu and other AI models understand and write Tigrinya and Amharic.',
   alternates: { canonical: '/leaderboard' },
 };
 
@@ -62,12 +62,12 @@ export default function LeaderboardPage() {
           Afelu Benchmark v{data.benchmarkVersion}
         </p>
         <h1 className="mt-3 max-w-3xl text-balance text-4xl font-semibold tracking-[-0.04em] text-emerald-950 sm:text-5xl">
-          How well does AI actually speak African languages?
+          How well does AI actually speak Tigrinya and Amharic?
         </h1>
         <p className="mt-5 max-w-2xl text-pretty text-lg leading-8 text-slate-600">
-          We ask Afelu and leading AI models the same questions in Amharic, Tigrinya,
-          Swahili, Yoruba, Hausa and isiZulu, then score every answer the same way. The
-          questions, scoring code and raw answers are open.
+          We ask Afelu and other AI models the same questions in Tigrinya and Amharic,
+          then score every answer the same way. The questions, the scoring code and the
+          raw answers are all open.
         </p>
 
         {preliminary && (
@@ -87,10 +87,15 @@ export default function LeaderboardPage() {
 }
 
 function ResultsTable() {
+  const gradedTypes = Object.entries(TYPE_LABELS).filter(([type]) =>
+    data.models.some((row) => row.byType[type] !== null && row.byType[type] !== undefined),
+  );
+  const openUngraded = !gradedTypes.some(([type]) => type === 'open');
+
   return (
     <div className="mt-10">
       <div className="overflow-x-auto rounded-3xl border border-white/80 bg-white/80 shadow-[0_32px_100px_-40px_rgba(6,78,59,.35)] backdrop-blur-xl">
-        <table className="w-full min-w-[720px] text-left text-sm">
+        <table className="w-full min-w-[520px] text-left text-sm">
           <caption className="sr-only">Benchmark scores by model and language</caption>
           <thead>
             <tr className="border-b border-emerald-950/10 text-xs uppercase tracking-wide text-slate-500">
@@ -141,8 +146,10 @@ function ResultsTable() {
         </table>
       </div>
 
-      <div className="mt-6 grid gap-4 sm:grid-cols-3">
-        {Object.entries(TYPE_LABELS).map(([type, label]) => (
+      <div
+        className={`mt-6 grid gap-4 ${gradedTypes.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}
+      >
+        {gradedTypes.map(([type, label]) => (
           <div key={type} className="rounded-2xl border border-white/80 bg-white/70 p-5 backdrop-blur">
             <p className="text-sm font-semibold text-emerald-950">{label}</p>
             <ul className="mt-3 space-y-1.5 text-sm">
@@ -165,6 +172,8 @@ function ResultsTable() {
           day: 'numeric',
         })}
         {data.judge && ` · open answers graded by ${data.judge.label} (${data.judge.model})`}.
+        {openUngraded &&
+          ' Open-ended answers are not graded yet, so scores cover knowledge and translation questions only.'}
       </p>
     </div>
   );
@@ -195,17 +204,17 @@ function Methodology() {
     {
       icon: Languages,
       title: 'Asked in the language',
-      body: 'Questions are written in each language, not translated from English, and cover local knowledge, everyday tasks and culture.',
+      body: 'Questions are written in Tigrinya and Amharic, not translated from English, and cover grammar, local knowledge, everyday tasks and culture.',
     },
     {
       icon: Scale,
       title: 'Three kinds of scoring',
-      body: 'Multiple-choice answers must match exactly. Translations are scored with chrF against a native reference. Open answers are graded against a written rubric, and an answer in the wrong language scores zero.',
+      body: 'Multiple-choice answers must match exactly. Translations are scored with chrF against a native reference. Open answers are graded against a written rubric. Answering Tigrinya in Amharic, or the reverse, is marked as a failure.',
     },
     {
       icon: Users,
       title: 'Reviewed by native speakers',
-      body: 'Every question is marked as reviewed only after a native speaker has checked it. Speak one of these languages? Help us review the questions.',
+      body: 'A question is marked as reviewed only after a native speaker has checked it. Speak Tigrinya or Amharic? Help us review and add questions.',
     },
   ];
 

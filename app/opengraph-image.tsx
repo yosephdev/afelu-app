@@ -91,7 +91,7 @@ export default function OpenGraphImage() {
               color: '#3F6259',
             }}
           >
-            Amharic · Tigrinya · Kiswahili · Yorùbá · Hausa · isiZulu · English
+            Tigrinya · Amharic · English
           </div>
         </div>
       </div>

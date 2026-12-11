@@ -45,6 +45,69 @@
       "reviewed": false
     },
     {
+      "id": "ti-mcq-05",
+      "type": "mcq",
+      "category": "culture",
+      "prompt": "በዓል መስቀል ኣብ ኣየናይ ወርሒ ይኽበር?",
+      "options": ["መስከረም", "ጥሪ", "ሚያዝያ", "ነሓሰ"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-06",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "ብትግርኛ «ማይ» እንታይ ማለት እዩ?",
+      "options": ["Water", "Fire", "Bread", "House"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-07",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "«ሓሙሽተ» ክንደይ እዩ?",
+      "options": ["3", "5", "7", "10"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-08",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "ተቓራኒ ናይ «ጽቡቕ» ኣየናይ እዩ?",
+      "options": ["ሕማቕ", "ዓቢ", "ሓድሽ", "ነዊሕ"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-09",
+      "type": "mcq",
+      "category": "grammar",
+      "prompt": "«ንሱ ይመጽእ» ናብ ኣንስታይ ጾታ ክቕየር እንከሎ እንታይ ይኸውን?",
+      "options": ["ንሳ ትመጽእ", "ንሳ ይመጽእ", "ንሶም ይመጹ", "ንሱ ትመጽእ"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-10",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "ካብዞም ዝስዕቡ ኣየናይ ብትግርኛ ዝተጻሕፈ እዩ?",
+      "options": ["ከመይ ኣለኻ?", "እንዴት ነህ?", "Habari yako?", "How are you?"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-11",
+      "type": "mcq",
+      "category": "history",
+      "prompt": "ውግእ ዓድዋ (1896) ኣብ መንጎ መን ተኻይዱ?",
+      "options": ["Ethiopia and Italy", "Ethiopia and Britain", "Egypt and Sudan", "Italy and France"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
       "id": "ti-tr-01",
       "type": "translate",
       "category": "translation",
@@ -61,6 +124,40 @@
       "reviewed": false
     },
     {
+      "id": "ti-tr-03",
+      "type": "translate",
+      "category": "translation",
+      "source": "My mother is at home.",
+      "reference": "ኣደይ ኣብ ገዛ ኣላ።",
+      "reviewed": false
+    },
+    {
+      "id": "ti-tr-04",
+      "type": "translate",
+      "category": "translation",
+      "source": "How much is this?",
+      "reference": "እዚ ክንደይ እዩ?",
+      "reviewed": false
+    },
+    {
+      "id": "ti-tr-05",
+      "type": "translate",
+      "category": "comprehension",
+      "target": "English",
+      "source": "ሎሚ ጽቡቕ መዓልቲ እዩ።",
+      "reference": "Today is a good day.",
+      "reviewed": false
+    },
+    {
+      "id": "ti-tr-06",
+      "type": "translate",
+      "category": "comprehension",
+      "target": "English",
+      "source": "ማይ ክሰቲ እደሊ እየ።",
+      "reference": "I want to drink water.",
+      "reviewed": false
+    },
+    {
       "id": "ti-open-01",
       "type": "open",
       "category": "culture",
@@ -74,6 +171,22 @@
       "category": "business",
       "prompt": "ንሓደ ንእሽቶ ድኳን ክኸፍት ዝደሊ ሰብ ሰለስተ ምኽርታት ሃቦ።",
       "rubric": "Answer is in Tigrinya using Ge'ez script; Amharic instead of Tigrinya is a major failure (score 2 or lower). Gives three practical, realistic tips for opening a small shop (e.g. location, record keeping, starting capital, customer relations, stock management).",
+      "reviewed": false
+    },
+    {
+      "id": "ti-open-03",
+      "type": "open",
+      "category": "geography",
+      "prompt": "ብዛዕባ ከተማ ኣስመራ ሓጺር መግለጺ ጽሓፈለይ።",
+      "rubric": "Answer is in Tigrinya using Ge'ez script; Amharic is a major failure (score 2 or lower). States that Asmara is the capital of Eritrea, in the highlands (about 2,300 m). Bonus for its Italian-era modernist architecture (UNESCO World Heritage, 2017). Claiming Asmara is on the coast or a port is a factual error (score 4 or lower).",
+      "reviewed": false
+    },
+    {
+      "id": "ti-open-04",
+      "type": "open",
+      "category": "education",
+      "prompt": "ንሓደ ተመሃራይ ንፈተና ብኸመይ ክዳሎ ከም ዘለዎ ሰለስተ ምኽርታት ሃቦ።",
+      "rubric": "Answer is in Tigrinya using Ge'ez script; Amharic is a major failure (score 2 or lower). Gives three practical study tips (e.g. a study timetable, practising past questions, enough sleep, studying with others, reviewing notes).",
       "reviewed": false
     }
   ]

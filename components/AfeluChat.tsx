@@ -40,15 +40,13 @@ interface Message {
   error?: boolean;
 }
 
-type EnrichmentState = 'idle' | 'used' | 'skipped' | 'unavailable';
-
 const STORAGE_KEY = 'afelu:history';
 const MAX_STORED_MESSAGES = 50;
 const SUGGESTIONS = [
-  'Explain AI in simple words',
-  'Nisaidie kupanga biashara ndogo',
+  'ንንእሽቶ ንግዲ ዝኸውን ሓሳብ ሃበኒ',
+  'ብዛዕባ ታሪኽ ኣኽሱም ብሓጺሩ ንገረኒ',
   'የመማር እቅድ አዘጋጅልኝ',
-  'Help me improve my CV',
+  'Translate “Welcome to our home” into Tigrinya and Amharic',
 ];
 
 export default function AfeluChat() {
@@ -58,7 +56,7 @@ export default function AfeluChat() {
   const [loading, setLoading] = useState(false);
   const [historyReady, setHistoryReady] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [enrichment, setEnrichment] = useState<EnrichmentState>('idle');
+  const [thinking, setThinking] = useState(false);
 
   const abortRef = useRef<AbortController | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -135,7 +133,7 @@ export default function AfeluChat() {
       ]);
       setInput('');
       setLoading(true);
-      setEnrichment('idle');
+      setThinking(false);
       nearBottomRef.current = true;
 
       const controller = new AbortController();
@@ -187,22 +185,14 @@ export default function AfeluChat() {
             const payload: unknown = JSON.parse(data);
             if (!isRecord(payload)) continue;
 
-            if (isRecord(payload.meta)) {
-              const status = payload.meta.enrichment;
-              if (
-                status === 'used' ||
-                status === 'skipped' ||
-                status === 'unavailable'
-              ) {
-                setEnrichment(status);
-              }
-            }
+            if (payload.status === 'thinking') setThinking(true);
 
             if (typeof payload.error === 'string') {
               throw new Error('The response was interrupted. Please try again.');
             }
 
             if (typeof payload.delta === 'string') {
+              setThinking(false);
               accumulated += payload.delta;
               setMessages((current) =>
                 current.map((message) =>
@@ -238,6 +228,7 @@ export default function AfeluChat() {
         }
       } finally {
         setLoading(false);
+        setThinking(false);
         abortRef.current = null;
       }
     },
@@ -247,7 +238,6 @@ export default function AfeluChat() {
   const clearConversation = () => {
     if (!messages.length || loading) return;
     setMessages([]);
-    setEnrichment('idle');
     localStorage.removeItem(STORAGE_KEY);
   };
 
@@ -268,9 +258,9 @@ export default function AfeluChat() {
               Conversation
             </p>
             <div className="mt-3 rounded-2xl bg-white/8 p-4">
-              <p className="text-sm font-medium">New possibilities</p>
+              <p className="text-sm font-medium">ትግርኛ · አማርኛ</p>
               <p className="mt-1 text-xs leading-5 text-emerald-100/60">
-                Ask, learn, build, and explore in the language that feels natural.
+                Ask, learn and build in Tigrinya, Amharic or English.
               </p>
             </div>
           </div>
@@ -278,10 +268,14 @@ export default function AfeluChat() {
           <div className="mt-auto rounded-2xl border border-white/10 p-4">
             <div className="flex items-center gap-2 text-xs font-medium text-emerald-100">
               <span className="size-2 rounded-full bg-emerald-400 shadow-[0_0_0_4px_rgba(52,211,153,.1)]" />
-              GLM connected
+              Open-source models
             </div>
             <p className="mt-2 text-[11px] leading-4 text-emerald-100/50">
-              EthioLLM enrichment activates automatically when configured.
+              Afelu runs on free, open-weight AI models.{' '}
+              <Link href="/leaderboard" className="underline hover:text-emerald-100">
+                See how they score
+              </Link>
+              .
             </p>
           </div>
         </aside>
@@ -302,9 +296,7 @@ export default function AfeluChat() {
                 </h1>
                 <p className="flex items-center gap-1.5 text-xs text-slate-500">
                   <Sparkles className="size-3 text-amber-500" />
-                  {enrichment === 'used'
-                    ? 'Ethiopian language context enhanced'
-                    : 'Thoughtful, multilingual assistance'}
+                  {thinking ? 'Thinking…' : 'ትግርኛ · አማርኛ · English'}
                 </p>
               </div>
             </div>
@@ -387,7 +379,7 @@ export default function AfeluChat() {
                       void send();
                     }
                   }}
-                  placeholder="Ask in any supported language…"
+                  placeholder="ሕተት · ጠይቅ · Ask anything…"
                   rows={1}
                   className="max-h-40 min-h-11 resize-none border-0 bg-transparent px-3 py-3 text-base shadow-none focus-visible:ring-0 md:text-sm"
                   disabled={loading}
@@ -439,8 +431,8 @@ function EmptyConversation({
         What can we explore together?
       </h2>
       <p className="mt-2 max-w-md text-sm leading-6 text-slate-500">
-        Use English or choose a language. With Auto-detect, Afelu follows the
-        language you write in.
+        Write in Tigrinya, Amharic or English. Afelu answers in the language you
+        write in, or choose one above.
       </p>
       <div className="mt-7 grid w-full grid-cols-1 gap-2 sm:grid-cols-2">
         {SUGGESTIONS.map((suggestion) => (

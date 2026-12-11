@@ -4,7 +4,7 @@
 
 **Brand:** Afelu
 **Primary promise:** AI that speaks your language.
-**Descriptor:** Africa’s multilingual AI companion.
+**Descriptor:** The AI companion for Tigrinya and Amharic.
 
 Afelu should feel warm, capable and locally aware. It should not look like a
 generic chatbot, a government service or a novelty “African AI” product.
@@ -57,7 +57,7 @@ backgrounds or replace it with a map/globe symbol.
 - Warm, direct and respectful.
 - Confident without claiming perfect accuracy.
 - Clear about supported languages and limitations.
-- Use “Africa’s multilingual AI companion” as context, not as a slogan in every
+- Use “The AI companion for Tigrinya and Amharic” as context, not as a slogan in every
   surface.
 - Never imply all African users, languages or cultures are the same.
 

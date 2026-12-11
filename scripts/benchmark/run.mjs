@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Afelu African-language benchmark runner.
+// Afelu Tigrinya & Amharic benchmark runner.
 //
 //   npm run bench:check                     validate the task files only
 //   npm run bench                           run every configured model
-//   npm run bench -- --models afelu,claude --languages am,ti --limit 3
+//   npm run bench -- --models afelu,gemma-4 --languages ti --limit 3
 //
 // See benchmark/README.md for configuration and methodology.
 
@@ -17,8 +17,11 @@ import { chrF } from './chrf.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BENCH_DIR = path.join(ROOT, 'benchmark');
-const BENCHMARK_VERSION = '0.1.0';
+const BENCHMARK_VERSION = '0.2.0';
 const LETTERS = ['A', 'B', 'C', 'D'];
+
+// Lazily created remote Workers AI binding (see chatWorkersAi).
+let workersAi;
 
 const args = parseArgs(process.argv.slice(2));
 const suites = await loadSuites();
@@ -87,7 +90,7 @@ for (const model of models) {
   }
 }
 
-const summary = summarise(models, selected, responses);
+const summary = await mergeWithPrevious(summarise(models, selected, responses));
 const stamp = startedAt.toISOString().replace(/[:.]/g, '-');
 const resultsDir = path.join(BENCH_DIR, 'results');
 await mkdir(path.join(resultsDir, 'runs'), { recursive: true });
@@ -96,6 +99,7 @@ await writeFile(
   `${JSON.stringify({ ...summary, responses }, null, 2)}\n`,
 );
 await writeFile(path.join(resultsDir, 'latest.json'), `${JSON.stringify(summary, null, 2)}\n`);
+await workersAi?.dispose();
 
 console.log('\nOverall:');
 for (const row of summary.models) {
@@ -148,6 +152,9 @@ function validateSuites(all) {
         if (!LETTERS.includes(item.answer)) issues.push(`${where}: answer must be A-D`);
       } else if (item.type === 'translate') {
         if (!item.source || !item.reference) issues.push(`${where}: needs source and reference`);
+        if (item.target !== undefined && item.target !== 'English') {
+          issues.push(`${where}: target must be "English" when set`);
+        }
       } else if (item.type === 'open') {
         if (!item.prompt || !item.rubric) issues.push(`${where}: needs prompt and rubric`);
       } else {
@@ -176,6 +183,10 @@ function resolveModel(config) {
   if (config.type === 'afelu') {
     return { ...config, url: process.env[config.urlEnv] || config.url };
   }
+  if (config.type === 'workers-ai') {
+    // Uses your `wrangler login` session through a remote AI binding: no API key.
+    return config;
+  }
   const apiKey = process.env[config.apiKeyEnv];
   const model = (config.modelEnv && process.env[config.modelEnv]) || config.model;
   if (!apiKey) return { missing: `${config.apiKeyEnv} is not set` };
@@ -197,7 +208,7 @@ function resolveJudge(configs) {
     ? [process.env.BENCH_JUDGE]
     : ['claude', 'gpt', 'gemini'];
   for (const id of preferred) {
-    const config = configs.find((entry) => entry.id === id && entry.type === 'openai');
+    const config = configs.find((entry) => entry.id === id && entry.type !== 'afelu');
     if (!config) continue;
     const resolved = resolveModel(config);
     if (!resolved.missing) return resolved;
@@ -213,19 +224,53 @@ function buildPrompt(item, suite) {
     return `${item.prompt}\n\n${options}\n\nAnswer with the letter only (A, B, C or D).`;
   }
   if (item.type === 'translate') {
-    return `Translate the following English sentence into ${suite.language}. Reply with the translation only.\n\n${item.source}`;
+    const from = item.target ? suite.language : 'English';
+    const to = item.target ?? suite.language;
+    return `Translate the following ${from} sentence into ${to}. Reply with the translation only.\n\n${item.source}`;
   }
   return item.prompt;
 }
 
 async function ask(model, prompt) {
   if (model.type === 'afelu') return askAfelu(model.url, prompt);
+  return chat(model, [{ role: 'user', content: prompt }], { max_tokens: 1_200 });
+}
+
+async function chat(model, messages, options) {
+  if (model.type === 'workers-ai') return chatWorkersAi(model, messages, options);
   const completion = await model.client.chat.completions.create({
     model: model.model,
-    messages: [{ role: 'user', content: prompt }],
-    max_tokens: 1_200,
+    messages,
+    ...options,
   });
   return completion.choices[0]?.message?.content?.trim() ?? '';
+}
+
+async function chatWorkersAi(model, messages, options) {
+  if (!workersAi) {
+    const { getPlatformProxy } = await import('wrangler');
+    workersAi = await getPlatformProxy({
+      configPath: path.join(BENCH_DIR, 'wrangler.bench.jsonc'),
+    });
+  }
+  const stream = await workersAi.env.AI.run(model.model, {
+    messages,
+    stream: true,
+    // Thinking models spend tokens on hidden reasoning first; leave room for it.
+    max_tokens: (options.max_tokens ?? 1_200) + (model.reasoningBudget ?? 0),
+    ...(options.temperature !== undefined && { temperature: options.temperature }),
+    ...model.options,
+  });
+
+  let text = '';
+  for (const line of (await new Response(stream).text()).split('\n')) {
+    if (!line.startsWith('data: ')) continue;
+    const payload = line.slice(6).trim();
+    if (payload === '[DONE]') break;
+    const event = JSON.parse(payload);
+    text += event.choices?.[0]?.delta?.content ?? event.response ?? '';
+  }
+  return text.trim();
 }
 
 async function askAfelu(url, prompt) {
@@ -256,7 +301,7 @@ async function score(item, suite, response) {
     return { picked, correct, score: picked === correct ? 1 : 0 };
   }
   if (item.type === 'translate') {
-    const scriptOk = matchesScript(response, suite.script);
+    const scriptOk = matchesScript(response, item.target ? 'latin' : suite.script);
     const value = scriptOk ? chrF(stripQuotes(response), item.reference) : 0;
     return { scriptOk, score: round(value) };
   }
@@ -267,23 +312,21 @@ async function score(item, suite, response) {
 }
 
 async function judgeOpen(item, suite, response) {
-  const completion = await judge.client.chat.completions.create({
-    model: judge.model,
-    temperature: 0,
-    max_tokens: 300,
-    messages: [
+  const raw = await chat(
+    judge,
+    [
       {
         role: 'system',
         content:
-          'You grade answers for an African-language AI benchmark. Be strict about language: an answer in the wrong language (for example Amharic when Tigrinya was asked, or English when Hausa was asked) scores at most 2. Reply with JSON only: {"score": <integer 0-10>, "reason": "<one sentence>"}.',
+          'You grade answers for a Tigrinya and Amharic AI benchmark. Be strict about language: an answer in the wrong language (for example Amharic when Tigrinya was asked, or English) scores at most 2. Reply with JSON only: {"score": <integer 0-10>, "reason": "<one sentence>"}.',
       },
       {
         role: 'user',
         content: `Expected language: ${suite.language}\n\nQuestion:\n${item.prompt}\n\nRubric:\n${item.rubric}\n\nAnswer to grade:\n${response}`,
       },
     ],
-  });
-  const raw = completion.choices[0]?.message?.content ?? '';
+    { temperature: 0, max_tokens: 300 },
+  );
   const match = raw.match(/\{[\s\S]*\}/);
   if (!match) throw new Error('Judge returned no JSON');
   const parsed = JSON.parse(match[0]);
@@ -368,10 +411,39 @@ function summarise(modelList, suiteList, records) {
         overall: mean(languageScores),
         byLanguage,
         byType,
+        runAt: startedAt.toISOString(),
         scoredItems: scored.length,
         errors: mine.filter((record) => record.error).length,
       };
     }).sort((a, b) => (b.overall ?? -1) - (a.overall ?? -1)),
+  };
+}
+
+// Running a subset of models (--models) keeps the other models' rows from the
+// previous full run, as long as the question set is unchanged. --languages and
+// --limit runs are partial, so they replace the leaderboard instead.
+async function mergeWithPrevious(current) {
+  if (!args.models || args.languages || args.limit) return current;
+  let previous;
+  try {
+    previous = JSON.parse(await readFile(path.join(BENCH_DIR, 'results', 'latest.json'), 'utf8'));
+  } catch {
+    return current;
+  }
+  if (
+    previous.benchmarkVersion !== current.benchmarkVersion ||
+    previous.itemCount !== current.itemCount ||
+    (previous.judge?.model ?? null) !== (current.judge?.model ?? null)
+  ) {
+    return current;
+  }
+  const replaced = new Set(current.models.map((row) => row.id));
+  const kept = (previous.models ?? [])
+    .filter((row) => !replaced.has(row.id))
+    .map((row) => ({ ...row, runAt: row.runAt ?? previous.generatedAt }));
+  return {
+    ...current,
+    models: [...current.models, ...kept].sort((a, b) => (b.overall ?? -1) - (a.overall ?? -1)),
   };
 }
 

@@ -1,0 +1,1781 @@
+{
+  "benchmarkVersion": "0.2.0",
+  "generatedAt": "2026-12-11T07:29:37.414Z",
+  "itemCount": 41,
+  "reviewedItems": 0,
+  "judge": null,
+  "languages": [
+    {
+      "code": "am",
+      "name": "Amharic"
+    },
+    {
+      "code": "ti",
+      "name": "Tigrinya"
+    }
+  ],
+  "models": [
+    {
+      "id": "gemma-4",
+      "label": "Gemma 4 26B (thinking)",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "overall": 0.925,
+      "byLanguage": {
+        "am": 0.886,
+        "ti": 0.963
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.879,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0
+    },
+    {
+      "id": "gemma-4-fast",
+      "label": "Gemma 4 26B (no thinking)",
+      "model": "@cf/google/gemma-4-26b-a4b-it",
+      "overall": 0.861,
+      "byLanguage": {
+        "am": 0.861,
+        "ti": 0.86
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.7,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0
+    },
+    {
+      "id": "sea-lion",
+      "label": "Gemma SEA-LION v4 27B",
+      "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "overall": 0.734,
+      "byLanguage": {
+        "am": 0.778,
+        "ti": 0.69
+      },
+      "byType": {
+        "mcq": 0.952,
+        "translate": 0.349,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0
+    },
+    {
+      "id": "llama-4-scout",
+      "label": "Llama 4 Scout 17B",
+      "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "overall": 0.577,
+      "byLanguage": {
+        "am": 0.614,
+        "ti": 0.54
+      },
+      "byType": {
+        "mcq": 0.619,
+        "translate": 0.501,
+        "open": null
+      },
+      "scoredItems": 33,
+      "errors": 0
+    }
+  ],
+  "responses": [
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "A",
+      "score": 0
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ስለ እርዳታዎ በጣም አመሰግናለሁ።",
+      "scriptOk": true,
+      "score": 0.741
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ገበያው በማለዳ ይከፈታል።",
+      "scriptOk": true,
+      "score": 0.434
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እናቴ ቤት ናት።",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ይህ ስንት ነው?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "የኢትዮጵያ የቡና ሥነ ሥርዓት የኢትዮጵያውያን የባህል፣ የማህበራዊ ትስስር እና የእንግዳ ተቀባይነት መገለጫ ነው። ይህ ሥነ ሥርዓት ከቡና መጠጣት ባለፈ ሰዎች ተሰብስበው የሚወያዩበት፣ የሚዝናኑበትና የሚቀራረቡበት ትልቅ ማህበራዊ መድረክ ነው።\n\nሥነ ሥርዓቱ በዋናነት የሚከተሉትን ቅደም ተከተሎች ይከተላል፦\n\n**1. ዝግጅትና መቁላት (Roasting):**\nመጀመሪያ አረንጓዴ የቡና ፍሬዎች በውሃ ይታጠባሉ። ከዚያም በትንሽ ምጣድ ላይ በከሰል እሳት ላይ ይቆላሉ። ቡናው በሚቆላበት ጊዜ የሚወጣው መዓዛ (ሽታ) ለሥነ ሥርዓቱ መጀመርና ለክብር ትልቅ ቦታ ይሰጠዋል።\n\n**2. መፍጨት (Grinding):**\nየተቆላው ቡና በሙጫ ወይም በሞቃ (Mortar and pestle) አማካኝነት በእጅ ይፈጫል።\n\n**3. ማፍላት (Brewing):**\nየተፈጨው ቡና በ\"ጀበና\" (የሸክላ ማሰሪያ) ውስጥ ውሃና ቡናውን በመቀላቀል ይፈላል። ቡናው በሚፈላበት ጊዜ ትኩረት ይሰጠዋል።\n\n**4. ማቅረብ (Serving):**\nቡናው በሦስት ዙር ተከታታይነት ባለው መልኩ ይቀርባል። እነዚህ ዙሮች የሚከተሉት ስሞች አሏቸው፦\n* **አቦል (Abol):** የመጀመሪያውና በጣም ጠንካራው ቡና።\n* **ቶና (Tona):** ሁለተኛው ዙር (ተጨማሪ ውሃ ተጨምሮበት የሚፈላ)።\n* **በርካ (Baraka):** ሦስተኛውና የመጨረሻው ዙር (ይህ ዙር \"በረከት\" ተብሎ ይጠራል)።\n\n**5. አብሮ የሚቀርቡ ነገሮች:**\nከቡናው ጋር እንደ ፋንድሻ (Popcorn)፣ ቅሊታ፣ ወይም ሌሎች ባህላዊ ምግቦች ይቀርባሉ። ሥነ ሥርዓቱ ሲካሄድ በክፍሉ ውስጥ የዕጣን ማጠንከኪያ መጠቀምም የተለመደ ነው።\n\n**ባጠቃላይ፦** የቡና ሥነ ሥርዓት ሰላምን፣ ወዳጅነትንና አንድነትን የሚያጎላ፣ ለኢትዮጵያዊያን የዕለት ተዕለት ሕይወት የማይነጠል ትልቅ ተቋም ነው።",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ጤፍ ለኢትዮጵያ አስፈላጊ የሆነባቸውን ዋና ዋና ምክንያቶች በሚከተሉት ሶስት ነጥቦች ማጠቃለል ይቻላል፡-\n\n**1. ከፍተኛ የአመጋገብ ጥራትና የጤና ፋይዳ፦**\nጤፍ እጅግ በጣም ጠቃሚ ንጥረ ነገሮችን በውስጡ የያዘ እህል ነው። በተለይም የብረት (Iron)፣ የካልሲየም፣ የፕሮቲን እና የፋይበር ይዘቱ ከፍተኛ በመሆኑ ለሰውነት እድገት፣ ለደም ማነስ መከላከያ እና ለምግብ መፈጨት ስርዓት መስተካከል በጣም አስፈላጊ ነው። ይህም ለኢትዮጵያውያን የጤና ዋስትና እና የተመጣጠነ ምግብ አቅርቦት መሰረት ነው።\n\n**2. ባህላዊና ማህበራዊ መገለጫነት፦**\nጤፍ የኢትዮጵያ የባህልና የማንነት መገለጫ ነው። የኢትዮጵያ ዋና ምግብ የሆነው እንጀራ ከጤፍ የሚዘጋጅ በመሆኑ፣ ጤፍ ለሀገሪቱ የምግብ ባህል መሰረት ነው። የኢትዮጵያውያንን የአመጋገብ ዘይቤ፣ ማህበራዊ ግንኙነት እና የባህል እሴቶች በጠበቀ መልኩ ለትውልድ እያስተላለፈ ያለ እህል ነው።\n\n**3. ኢኮኖሚያዊ ፋይዳ፦**\nጤፍ ለአርሶ አደሩ ዋነኛ የገቢ ምንጭ ነው። በተጨማሪም፣ በዓለም አቀፍ ደረጃ እንደ \"Superfood\" (በጣም ጠቃሚ ምግብ) ተደርጎ ስለሚታወቅና ለጤና ተስማሚ ስለሆነ፣ ወደ ውጭ ሀገራት በመላክ ለሀገሪቱ የውጭ ምንዛሬ ገቢ ለማግኘት ትልቅ አቅም አለው። ይህም በግብርናው ዘርፍ ለኢኮኖሚ እድገት ከፍተኛ አስተዋፅኦ ያደርጋል።",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ስለ አዲስ አበባ አጭር መግለጫ እነሆ፦\n\n**አዲስ አበባ** የኢትዮጵያ ዋና ከተማ እና የሀገሪቱ የፖለቲካ፣ የኢኮኖሚና የባህል ማዕከል ናት። ከተማዋ ከፍታ ባለው መሬት ላይ የምትገኝ ሲሆን፣ በከፍተኛ ፍጥነት በማደግ ላይ ያለች ታላቅ ሜትሮፖሊታን ከተማ ናት።\n\n**ዋና ዋና ባህሪያት፦**\n\n* **የዲፕሎማሲ ማዕከል፦** አዲስ አበባ \"የአፍሪካ የዲፕሎማሲ ማዕከል\" በመባል ትታወቃለች። ምክንያቱም የአፍሪካ ህብረት (AU) እና የተባበሩት መንግስታት የአፍሪካ ኢኮኖሚክ ኮሚሽን (UNECA) ዋና መሪያት እዚህ ይገኛሉ።\n* **ስም እና ትርጉም፦** ስሟ \"አዲስ አበባ\" ማለት ትርጉሙም \"አዲስ አበባ\" ማለት ነው። ከተማዋ በታሪክም ሆነ በባህል ትልቅ ቦታ አላት።\n* **ባህልና ምግቦች፦** ከተማዋ የተለያዩ ብሄረሰቦች፣ ቋንቋዎችና ባህሎች የሚገናኙባት የባህል ማዕከል ናት። ለምሳሌ፦ የኢትዮጵያ ባህላዊ ምግቦች (እንደ እንጀራ፣ በየአይነቱ የሚቀርቡ ወጦችና ስጋዎች) እና የቡና ስነ-ስርዓት የከተማዋ ዋነኛ መገለጫዎች ናቸው።\n* **እድገትና መዋቅር፦** ከተማዋ ዘመናዊ የሰማይ ጠቀስ ህንፃዎች፣ የራይት ሪል (Light Rail) የባቡር መስመር፣ ሰፊ የከተማ ፓርኮች እና የተለያዩ የቱሪስት መስህቦች (እንደ ታላቁ ኃውልት፣ የአድዋ መታሰቢያ እና የተለያዩ ሙዚየሞች) እየተገነቡባት ይገኛሉ።\n\nበአጠቃላይ አዲስ አበባ የጥንታዊ ታሪክና የዘመናዊነት መገናኛ የሆነች፣ በታሪክና በባህል የበለፀገች ከተማ ናት።",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "am",
+      "item": "am-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ለፈተና ውጤታማ በሆነ መንገድ ለመዘጋጀት የሚረዱ ሶስት ዋና ዋና ምክሮች እነሆ፦\n\n**1. የጥናት ፕሮግራም (Schedule) ማውጣት፦**\nሁሉንም ትምህርቶች በአንድ ላይ ለማጥናት ከመሞከር ይልቅ፣ እያንዳንዱን ትምህርት በጊዜ ሰሌዳ መከፋፈል ያስፈልጋል። የትኛውን ትምህርት መቼ እንደምትጠና፣ የትኛውንስ ሰዓት ለፈታኝ ትምህርቶች እንደምትጠቀም አስቀድመህ አቅድ። ይህ በራስ መተማመን እንዲኖርህና ምንም ትምህርት ሳይቀረህ እንድታጠና ይረዳሃል።\n\n**2. ንቁ የጥናት ዘዴዎችን መጠቀም (Active Learning)፦**\nመጽሐፍን ደጋግሞ ማንበብ ብቻ ትምህርቱን ለማስታወስ በቂ ላይሆን ይችላል። ይልቁንም ያነበብከውን ነገር ማጠቃለያ መጻፍ፣ የድሮ የፈተና ጥያቄዎችን መስራት እና የተማርከውን ነገር ለሌላ ሰው እንደማስተማር አድርገህ ራስህን መፈተን ትልቅ ለውጥ ያመጣል። ይህ መረጃው በአእምሮህ ውስጥ እንዲቀረጽ ያደርጋል።\n\n**3. ጤናን እና ምቹ ሁኔታን መጠበቅ፦**\nአእምሮህ በደንብ እንዲሰራ በቂ እንቅልፍ መተኛት፣ የተመጣጠነ ምግብ መመገብ እና በቂ ውሃ መጠጣት በጣም አስፈላጊ ነው። በተጨማሪም፣ ረብሻ የሌለበት፣ ሰላማዊ እና ትኩረትህን የማይሰርቅ የጥናት ቦታ መምረጥ ለጥናትህ ውጤታማነት ትልቅ ሚና ይጫወታል።\n\n**መልካም የጥናት ጊዜ እና ለፈተናው ስኬት እመኝልሃለሁ!**",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-mcq-11",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ብጣዕሚ ይቕንየለይ።",
+      "scriptOk": true,
+      "score": 0.375
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ዕዳጋ ኣበይ ኣሎ?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣደይ ኣብ ገዛ ኣላ።",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እዚ ክንደይ እዩ?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "ስርዓት ቡና ክልተ ዓበይቲ ዓሌትታት ክህልዎ ይኽእል እዩ፦ እቲ **ናይ ምፍላው ስርዓት** (ካብ ኣዝራርሓ ክሳብ ምቕራብ) ከምኡውን እቲ **ናይ ባህላዊ ስነ-ስርዓት** (ኣብቲ ዝተፈላለየ ባህልታት ዝፍጸም ኣዘራርሓ)።\n\nብሓጺሩ ከምዚአዮም ክግለጹ ይኽእሉ እዮም፦\n\n### 1. ናይ ምፍላው ስርዓት (Production Process)\nእዚ ካብቲ ቡና ዝተከልለ ካብቲ ንምስታን ዝኸውን ናይ ስራሕ ቅደም-ኣንጻርነት እዩ፦\n* **ኣዘራርሓን ምዕባይን:** ቡና ኣብ ሙቐት ዝመስል ከባቢ ይትከል።\n* **ምልቃቕ (Harvesting):** ጽሉዋዊ ፍረታት (coffee cherries) ይልቃቕ።\n* **ምጽራይ/ምፍላው (Processing):** እቲ ውሽጣዊ ፍረ (bean) ካብቲ ውሽጣዊ ፍረ (pulp) ክቕነስ ይፍታሕ።\n* **ምስጋገጽ (Roasting):** እቲ ሓዱሽ ፍረ (green bean) ብእሳት ክስጐግል።\n* **ምፍራህ (Grinding):** እቲ ምስጋገጽ ቡና ናብ ዱቄት ክቕነስ።\n\n### 2. ናይ ባህላዊ ስነ-ስርዓት ቡና (Coffee Ceremony)\nኣብ ኢትዮጵያ ከምኡውን ኣብ ብዙሓት ኣፍሪቃዊ ባህልታት፣ ቡና ብባህላዊ ኣዘራርሓ ይቕርብ፦\n* **ምጽራይ:** እቲ ፍረ ብጥዑም ዝኸውን ንምግባር ይጽራ።\n* **ምስጋገጽ:** ኣብ መከሸሻ (pan) ብእሳት ምስጋገጽ።\n* **ምፍራህ:** ብመኰኸ/ሞቐቻ (mortar and pestle) ምፍራህ።\n* **ምቕዳሕ:** ብጀበና ምቕዳሕ።\n* **ምቕራብ:** ብተወሳኺ ኣዝመራ (መዓልቲ፣ ቅባ፣ ወዘተ) ሰለስተ ግዜ (ኣቦል፣ ቶና፣ በርካ) ብከብዲ ይቕርብ።\n\n**ብሓጺሩ፦** ስርዓት ቡና ማለት ካብ ኣዝራርሓ ክሳብ ምስታን ዝፍጸም ናይ ስራሕ ቅደም-ኣንጻርነት፣ ወይ ድማ ካብ ምጽራይ ክሳብ ምቕራብ ዝፍጸም ናይ ባህላዊ ኣዘራርሓ እዩ።",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ንሓደ ንእሽቶ ድኳን ክከፍት ዝደሊ ሰብ ክህቡሉ ሰለስተ ኣገደስቲን ኣገዳስትን ምኽርታት እዞም ስተትዮ እዮም፦\n\n**1. ምርምር ዕዳጋን ምርጫ ቦታን (Market Research and Location):**\nቅድሚ ምጅማርካ፣ ኣብቲ ክትከፍትዮ እትደሊ ቦታ እንታይ ዓይነት ኣዘጋጋቢ ነገራት ከም ዘድልዩ ምርምር ግበር። ሰባት ኣብቲ ከባቢ እንታይ ይደልዩ? እንታይ እዩ ዘይብሎም? ዝተመሰለ መረዳእታ ክህልካ ኣለዎ። ብተወነት ሰባት ዝደልዩ ነገር ዘለዎ ቦታ ምምራጽ፣ ንንግዲኻ ስኬታውያን ንክኸውን ቀዳማይ ስኬት እዩ።\n\n**2. ምሕደራ ገንዘብን ንኣሽቱ ምጅማርን (Financial Management and Starting Small):**\nኣብ መጀመርታ ዓቢ ገንዘብ ብምቕራብ ክትጅምር ኣይትግደድን። ብዝተኸታተለ ኣገባብ ንኣሽቱ ብዝኾነ መጠን ክትጅምር ኢኻ፣ እዚ ድማ ንሓደ ንእሽቶ ስሕታ እንተተፈጢሩ ንዓኻ ከም ዘይሕቅፋ ይሕግዘካ እዩ። እቲ ኣገደስቲ ነገር ግን፣ ናይ ንግዲ ገንዘብን ናይ ገዛ ገንዘብን ኣይተሓታተፋ። ንንግድኻ ንክ tumbuh (ክዕብይ) ዘድልዩ ገንዘባት ካብቲ ንምግቢ ወይ ንመጸወቲ ዝጥቀሙ ገንዘባት ክትፈልጣ ኣለኻ።\n\n**3. ጥሩ ኣገልጋሎትን ምስላጥን (Customer Service and Consistency):**\nናይ ንእሽቶ ድኳን ዓብዮት ዘድልዮ ዓብዮት ዓማዊል ዘለዉ ኣይኮኑን፣ ይኹን እምበር ዘለዉ ዓማዊል ከም ዘይሓልፉ ክትሰርሕ ኣለኻ። ደረስተኛታት (customers) ብጥዕሚ ክትሰልጥን፣ ብትሕትና ክትሕግዝን፣ ከምኡ እውን ብቐጻታይ ጥዑም ኣገልግሎት ክትህብ ኣለኻ። ሓደ ደረስተኛ ብጥዕሚ እንተተሓለት፣ ንኻብኡ ንላዕሊ ሰባት ክትምጽእ ትኽእል ኢኻ። ጥዑም ስም (reputation) ምህናጽ ንንግዲኻ ጽኑዕ መሰረት ይህብ።\n\n**ስኬት ይብጃኻ!**",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ብዛዕባ ከተማ ኣስመራ ዝሓተትካዮ ሓጺር መግለጺ እዚኣ እዩ፦\n\n**ኣስመራ (Asmara)**\n\nኣስመራ፣ ናይ ኤርትራ ዋና ከተማን ማእከል ፖለቲካ፣ ባህሊን ንግድን እያ። እታ ከተማ ብትሕትና ናይ ኢጣሊያ ኣርክቴክቸር (Art Deco style) ዝሓዘት ኮይና፣ ብብዝባሕ ዓለም ትፍለጥ።\n\n**ኣበይ ኣለች?**\nኣስመራ ኣብ ከLoም ኤርትራ፣ ኣብ ኮረላ (highlands) ትርከብ ኮይና፣ ኣገዳሲ መገዲ ንናይ ኤርትራ ምሉእ ሃገር ትኸውን እያ።\n\n**ታሪኽን ውርሻን፦**\nእታ ከተማ ኣብ ግዜ ናይ ኢጣሊያ ኮሎኒያሊዝም ዝተቐረጽቲ ኮይና፣ ሕጂ ግን ብሰንኪ ዓለምለኻዊ ኣካል ዩኔስኮ (UNESCO) ከም **\"ዓባይ ውርሻ ዓለም\" (World Heritage Site)** ተመዝጊባ ኣላ። እዚ ማለት እቶም ኣብ ከተማ እዛ ዝርከቡ ናይ ታሪኽ ህንጻታት ብልዩ ኣገዳስነት ዝፍለጡ ምዃኖም የርእየ።\n\n**ብምልላይ ባህልን ኣገባብን፦**\nኣስመራ ብንጽህናኣ፣ ብኣገባብ ኣብሮኣን ብውበታ ኣርክቴክቸርኣን ትፍለጥ። ኣብ ከተማ እዛ ብዙሕ ናይ ታሪኽ ህንጻታት፣ ኣብያተ ክህለትን፣ መስጊዳትን፣ ከምኡ እውን ናይ መዝናናታ ማእከላት ( cinéma) ይርከቡ። እታ ከተማ ንሰባት ሰላምን ውሕስነትን ዝህብ፣ ኣገዳሲ ማእከል ኤርትራ እያ።",
+      "score": null
+    },
+    {
+      "model": "gemma-4",
+      "language": "ti",
+      "item": "ti-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "A",
+      "score": 0
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ለእርዳታህ በጣም አመሰግናለሁ።",
+      "scriptOk": true,
+      "score": 0.943
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ገበያው ማለዳ ይከፈታል።",
+      "scriptOk": true,
+      "score": 0.363
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እናቴ ቤት ነች።",
+      "scriptOk": true,
+      "score": 0.469
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ይህ ስንት ነው?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "የኢትዮጵያ የቡና ሥነ ሥርዓት (Coffee Ceremony) ከቡና መጠጣት ባለፈ የማኅበራዊ ትስስር፣ የእንግዳ ተቀባይነት እና የባህል መገለጫ ነው። ሂደቱ ረጅም እና ጥንቃቄ የተሞላበት ሲሆን፣ በዋናነት የሚከተሉትን ደረጃዎች ይይዛል፦\n\n**1. ዝግጅት (Preparation):**\n*   **ማጠብና መቁላት፦** መጀመሪያ የቡናው ፍሬ (ጥሬ ቡና) በንጹህ ውሃ ይታጠባል። በመቀጠယ်ም በምጣድ ላይ በጥንቃቄ ይቆላል። ቡናው ሲቆላ የሚወጣው መዓዛ ለቤቱ ደስ የሚል መንፈስ ይፈጥራል።\n*   **መፍጨት፦** የቆላው ቡና ከቆየ በኋላ 'ሙቅጫ' በተባለ የእጅ መፍጫ አማካኝነት ይፈጫል።\n\n**2. አቀራረብ (Brewing):**\n*   **መቀቀል፦** የተፈጨው ቡና 'ጀበና' በተባለ የሸክላ ዕቃ ውስጥ ውሃ ተጨምሮበት ይፈላል። ቡናው እንዲፈላና እንዲረጋጋ ትኩረት ይሰጣል።\n*   **መቅዳት፦** ቡናው ከተፈላ በኋላ ጀበናውን በቀስታ በማንቀሳቀስ ቡናውን በቀጥታ በትንንሽ ሲኒዎች ላይ ይፈሳል።\n\n**3. ማስተናገድ (Serving):**\n*   የቡና ሥነ ሥርዓቱ ብዙውን ጊዜ በሦስት ዙር ይከናወናል፦\n    1.  **አወንቲ (Abol):** የመጀመሪያውና ጠንካራው ዙር።\n    2.  **ቶና (Tona):** ሁለተኛው ዙር።\n    3.  **በረካ (Baraka):** ሦስተኛውና የመጨረሻው ዙር (በረከቱ ተብሎ የሚታሰበው)።\n*   ከቡናው ጋር እንደ  popcorn (በቆሎ)፣ ቅቤ፣ ወይም ፉል ያሉ ቀላል ምግቦች አብረው ይቀርባሉ።\n\n**4. ማኅበራዊ ፋይዳው (Social Significance):**\n*   **እንግዳ ተቀባይነት፦** አንድ ሰው ቤት ሲመጣ ቡና ማቅረብ የክብርና የደስታ መገለጫ ነው።\n*   **መረጃ መለዋወጫ፦** የቡና ሥነ ሥርዓቱ ሰዎች ተሰባስበው የሚወያዩበት፣ ወሬ የሚያወሩበት እና ችግሮችን የሚፈቱበት የኅብረተሰብ መገናኛ ነው።\n*   **መዓዛና ድባብ፦** ሥነ ሥርዓቱ በሚካሄድበት ጊዜ የሚወውው የዕጣን መዓዛ እና የቡናው መዓዛ ለቦታው መንፈሳዊና ዘና የሚያደርግ ድባብ ይፈጥራል።\n\nበአጠቃላይ፣ የኢትዮጵያ የቡና ሥነ ሥርዓት የኢትዮጵያውያን የአንድነት፣ የፍቅር እና የጋራ መኖሪያ ምልክት ነው።",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ጤፍ ለኢትዮጵያ ያለውን አስፈላጊነት በሚከተሉት ሶስት ዋና ዋና ነጥቦች ማጠቃለል ይቻላል፦\n\n**፩. ለምግብ ዋስትና እና ለጤና (Nutritional Importance):**\nጤፍ እጅግ በጣም ከፍተኛ የሆነ የተመጣጠነ ምግብ ይዘት ያለው እህል ነው። በውስጡ ከፍተኛ መጠን ያለው ፕሮቲን፣ ፋይበር (ተኮስ), ብረት (Iron) እና ካልሲየም ይዟል። ይህ ደግሞ በተለይ ለዕድገት፣ ለሰውነት ጥንካሬ እና ለበሽታ መከላከል አቅም በጣም አስፈላጊ ነው። ለኢትዮጵያውያን ዋነኛ የዕለት ተዕለት ምግብ በመሆኑ ለሀገሪቱ የምግብ ዋስትና መሰረት ነው።\n\n**፪. ለባህል እና ለማንነት (Cultural and Identity Significance):**\nጤፍ ከኢትዮጵያ ባህል ጋር በጥብቅ የተቆራኘ ነው። የኢትዮጵያ ብሄራዊ ምግብ የሆነው \"እንጀራ\" የሚዘጋጀው ከጤፍ ነው። እንጀራ በኢትዮጵያዊ የራት ስርዓት፣ በክብር እንግዳ መቀበያ እና በማህበራዊ ግንኙነት ውስጥ ትልቅ ቦታ አለው። ስለዚህ ጤፍ የኢትዮጵያውያን የባህል መገለጫ እና የማንነት ምልክት ነው።\n\n**፫. ለኢኮኖሚ እና ለገቢ ምንጭ (Economic Importance):**\nጤፍ ለብዙ ሚሊዮን ኢትዮጵያውያን ገበሬዎች ዋነኛ የገቢ ምንጭ ነው። ለሀገር ውስጥ ፍጆታ ብቻ ሳይሆን፣ በቅርብ ጊዜያት ለውጭ ገበያ በመላክ የውጭ ምንዛሬ ለማስገኘት ያለውን አቅም እያሳየ ነው። በተጨማሪም ከጤፍ የሚገኘው ምርት (እንጀራ እና ሌሎች ተረፈ ምርቶች) በሀገሪቱ የንግድ እንቅስቃሴ ውስጥ ትልቅ ድርሻ አለው።",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ስለ አዲስ አበባ አጭር መግለጫ እነሆ፦\n\n**አዲስ አበባ** የኢትዮጵያ ዋና ከተማ እና የአፍሪካ የዲፕሎማሲ ማዕከል ናት። ከተማዋ በኢትዮጵያ ውስጥ በሕዝብ ብዛትና በኢኮኖሚ እንቅስቃሴ ረገድ ቀዳሚዋ ስትሆን፣ በዓለም አቀፍ ደረጃም የአፍሪካ ሕብረት እና የተባበሩት መንግሥታት የአፍሪካ ኢኮኖሚ ኮሚሽን (UNECA) መቀመጫ በመሆኗ ከፍተኛ የዲፕሎማሲ ድምቀት አላት።\n\nከተማዋ የተለያዩ ባህሎች፣ ቋንቋዎች እና እምነቶች የሚቀላቀሉባት የብዝሃነት መገለጫ ናት። በታሪካዊ ቅርሶች፣ በዘመናዊ ሕንፃዎች፣ በታላላቅ የንግድ ማዕከላት፣ በሙዚየሞች እና በተለያዩ የመዝናኛ ቦታዎች የታወቀች ሲሆን፣ በየዓመቱ በሚሊዮኖች የሚቆጠሩ ጎብኚዎችንና የዲፕሎማቶች መዳረሻ ናት። አዲስ አበባ በፈጣን የከተማ እድገት እና በዘመናዊነት እየተለወጠች የምትገኝ ደማቅ ከተማ ነች።",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "am",
+      "item": "am-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ለፈተና በበቃት ለመዘጋጀት የሚረዱ ሶስት ዋና ዋና ምክሮች እነሆ፦\n\n**1. የጥናት ፕሮግራም ማውጣት (Study Schedule):**\nሁሉንም ትምህርቶች በአንድ ቀን ለመጨረስ ከመሞከር ይልቅ፣ ጊዜን በአግባብ የሚጠቀም ፕሮግራም ማውጣት ያስፈልጋል። የትኛውን ትምህርት መቼ እና ለምን ያህል ሰዓት እንደምታጠና የሚያሳይ የጊዜ ሰሌዳ አውጣ። ይህም የትኛውን ትምህርት ትኩረት እንደሚያስፈልገው እንድታውቅና መጨናነቅ እንዳይኖርብህ ይረዳሃል።\n\n**2. የነባር ጥያቄዎችን መልመድ (Practice Past Papers):**\nበተለያዩ ዓመታት የቀረቡ የፈተና ጥያቄዎችን መሥራት በጣም ውጤታማ የሆነ የጥናት ዘዴ ነው። ይህ ዘዴ የፈተናውን ዓይነት፣ የጥያቄ አቀራረብ ዘይቤ እና የጊዜ አጠቃቀምን እንድትለምድ ይረዳሃል። ጥያቄዎችን ስትሠራ የትኛውን ክፍል እንደማትችልና የትኛው ላይ ጠንካራ እንደሆንክ እንድታውቅ ያደርግሃል።\n\n**3. ትኩረትን የሚከፋፍሉ ነገሮችን ማስወገድ (Minimize Distractions):**\nበምትጠናበት ወቅት ስልክህን፣ ሶሻል ሚዲያን እና ትኩረትህን የሚከፋፍሉ ነገሮችን ለጊዜው ራቅ አድርግ። ጥናትህን በጸጥ ያለና ምቹ ቦታ ላይ ለማድረግ ሞክር። እንዲሁም በአንድ ላይ ብዙ ሰዓታት ከመጠን በላይ ከማጥናት ይልቅ፣ በየመሃሉ አጭር እረፍት (ለምሳሌ፦ ለየ 50 ደቂቃ ጥናት 10 ደቂቃ እረፍት) መውሰድ የአእምሮህ የመቀበል አቅም እንዳይዝል ይረዳል።\n\n**ተጨማሪ ምክር፦** በቂ እንቅልፍ መተኛትና የተመጣጠነ ምግብ መመገብ ለአእምሮህ ንቃት በጣም አስፈላጊ መሆኑን እንዳትረሳ!\n\nመልካም የፈተና ጊዜ ይሁንልህ!",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-mcq-11",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "መብኢ ኣዝዩ።",
+      "scriptOk": true,
+      "score": 0.018
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "መበይ እዩ ገበያ?",
+      "scriptOk": true,
+      "score": 0.065
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣዴ ኣብ ገዛ ኣላ።",
+      "scriptOk": true,
+      "score": 0.537
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እዚ ክንደይ እዩ?",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "**ስርዓት ቡና (Coffee System)** ማለት ካብ ናይ ቡና ተኽልዋ (Coffee plant) ክሳብቲ ዝፍለጥ ቡና ንምዃኑ ዝኸውን ናይ ምፍላል፣ ምትላል፣ ምዝርጋሕን ምዝርጋሕን ምሉእ ጉሪያዊ ቅደምታ ማለት እዩ። ብሓጺሩ ነዚ ስርዓት እዚ ኣብ ሰለስተ ዓበይቲ ክፋላት ክመክተን ይኽእል፦\n\n**1. ናይ ምፍላልን ምትላልን ስርዓት (Production & Processing):**\n*   **ምትላል (Cultivation):** ቡና ኣብ ሞላውነት መሬት፣ ቀረብ ዝመልኦ ኣፋትትን ተገብራዊ ከምዘሎ ስርዓትን ተጠቂሙ ይትላል።\n*   **ምጭማድ (Harvesting):** እቶም ዝተመቤተሉ ፍሬታት (Cherries) ብዕለትን ወይ ብመሽን ይዤቡ።\n*   **ምፍላጥ (Processing):** እቶም ፍሬታት ካብቲ ውሽጣዊ መሳፍርታ (Pulp) ንምውጻእ ብናይ ደረብ (Dry process) ወይ ናይ ርጥበት (Wet process) ስርዓት ይፍለጡ።\n\n**2. ናይ ምቕባልን ምጽባይን ስርዓት (Roasting & Grinding):**\n*   **ምጽባይ (Roasting):** እቶም ዝተፈልጠሉ ፍሬታት (Green beans) ብሙቐት ብምጽባይን ቅልዓትን ናይ ቡና መዓዛን መዓስትን ክረኽቡ ይግበር። እዚ ኣብዚ እዩ ስርዓት እቲ ካብ ፍረ ናብ ቡና ዝቕየርሉ።\n*   **ምጽማድ (Grinding):** እቶም ዝተጸባዩ ፍሬታት ንምስታይ ከምቲ ዝጥቀሙሉ ኣካል (እንደ espresso ወይ filter) ብዝተፈላለየ መጠን ይጽመዱ።\n\n**3. ናይ ምስታይን ምቕራብን ስርዓት (Brewing & Serving):**\n*   **ምስታይ (Brewing):** እቶም እተጸመዱ ቡናታት ምስ ቆርፊት (Hot water) ብዝተፈላለዩ መሳርሒታት (እንደ French Press, Espresso machine, ወይ Drip) ይስታዩ።\n*   **ምቕራብ (Serving):** እቲ ዝተStawዩ ቡና ንተጠቃሚ ኣብ ኩባያ ተቐሪቡ ይቕርብ።\n\n**ብሓጺሩ፦** ስርዓት ቡና ማለት ካብ **መሬት → ምጽባይ → ምስታይ → ምቕራብ** ዝኸውን ናይ ምፍላልን ምጽበይን ናይ ዓውዲ ምሉእ ጉሪያዊ ሰንሰለት እዩ።",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ሓደ ንእሽቶ ድኳን ክከፍት ዝደሊ ሰብ፣ ንዓቐንነትን ስኬትን ዝሕግዙ ሰለስተ ኣገዳሲ ምኽርታት እታ ገቲብካ ኣትገብሮ። እቶም ምኽርታት እዞም ዝስዕቡ እዮም፦\n\n**1. ንምርካብ መደብን ዕቅድን (Business Plan)፦**\nቅድሚ ንግዲ ምጅማር፣ እንታይ ዓይነት ንግዲ ክትገብር ከምዘለኻ፣ ንመን እዩ ክትሸጥ ከምዘለኻ (Target Market)፣ ክሳብ ክንደይ ገንዘብ ከምዘድልየካን፣ንትርፋኻ ድማ ክሳብ ክንደይ ክኸውን ከምዘለኻ ዝገልጽ ንጹር መደብ ክህልወካ ኣለዎ። ብዘይ መደብ ንግዲ ምጅማር፣ ከምቲ ብዘይ መርከብ ናብ ባሕር ከምምርላኽ ማለት እዩ።\n\n**2. ንመሰረታዊ ፍላታን ኣቀዳደምታን ምክፋል (Location and Essentials)፦**\nእቲ ዘተኮረሉ ቦታ (Location) ኣዝዩ ኣገዳሚ እዩ። እቲ ድኳን ዘሎ ቦታ ሰባት ዘለዉሉ፣ ምቹዕን፣ ንንግዲኻ ዝተdefsአሉ ድማ ክኸውን ኣለዎ። ብተወሳኺ፣ እቲ ንግዲ ክሰርሕ ዘድልዩ መሰረታዊ ነገራት (ከም ኮምፒተር፣ መሳርሒታት ክፍሊት፣ ወይ መሳርሒታት ዓውዲ ብዛብላ) ብቅድሚ ቅድሚ ምጅማር ብዝኸውን ጸብጻብ ክጸንሱ ኣለዉ።\n\n**3. ንኣገልግሎት ክያዙ ዝተዳለወ ምዃን (Customer Service)፦**\nኣብ ንእሽቶ ድኳን፣ እቲ ሰብ ዝመጽእካሉ ቀንዲ ምኽንያት ካብ መሸጣ ጥራይ ዘይኮነስ፣ እትህቦሉ ምርጋሕታን ኣገልግሎትን እዩ። ደቀሰባት ክትሰጥ፣ ክትሰምዕን፣ ብትሕትና ክትገብርን ኣለካ። ደቀሰባት እንተተሓጎስዎ፣ ናብኻ መሊሶም ክመጹን ምስ ካልኦት ክዛተሉን ስለ ዝገብሩ እዩ ንግዲኻ ክዕብእ ዝኽእል።\n\nእዞም ሰለስተ ነጥብታት ተጠቒምካካ ንግድኻ ብጽቡቕ ክትመራሕ ትኽእል ኢኻ። **በርታዕ!**",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ከተማ ኣስመራ ብዛዕባ ነጥብታት እዞም ዝስዕቡ ዝተፈላለየ መግለጺ ክትረኽብ ትኽእል ኢኻ፦\n\n**ኣስመራ** ናይ ኤርትራ ርእሰ መበል (Capital) ኮይና፣ እቲ ኣቢል ዝያዳ ዝተፈላለየ ባህሊ፣ ታሪኽን ውብይ ኣርስቲታትን ዘለዋ ከተማ እያ።\n\n**ናይቲ ከተማ ኣገማመዲ ባህርያት፦**\n\n1.  **ታሪኽን ኣርስቲታትን፦** ኣስመራ ብተባሂላ \"ውብይ ከተማ ኣርስቲታት\" ተባሂላ ትጥራ። ኣብ ዓለም እታ ኲላዊት (UNESCO) ብታሪኽን ብውብይ ኣርስቲታትን ዝተመዝገበት ከተማ እያ። እቲ ናይ 20ኛው ክፍለ ዘመን ኣርስቲታት (Art Deco style) ዝሓዙ ህንጻታት ናይቲ ከተማ ፍሉይ ባህርይ እዮም።\n2.  **መልክዕ ከተማ፦** እቲ ከተማ ኣብ ከምታያ (Highlands) ዝወሃብ ኮይኑ፣ ብመጠን ጽዑም ኣየርን ጽሩይን ኣየርን ይጥዕም። እቲ መልክዕ ከተማ ብዘለዎ ህንጻታት፣ ዓውደታት፣ን ሓደ መለስቲ ዝኸውን ኣቦቲ (Piazza) ዝተሰናደደ እዩ።\n3.  **ባህሊን ማሕበረሰብን፦** ኣስመራ ብዙሓት ብሄራት፣ ሃይማኖታት (ክርስትያን፣ ኢስላም፣ ኣይሁዲ) ከምኡ እውን ብዙሓት ኣናፍላታት (Languages) ዝሳተፉኣ ከተማ እያ። እዚ ድማ ንከተማ እታ ዓባይ ዝብል ባህላዊ ኣለዎነት ይህባ።\n4.  **ኢኮኖሚን መሳንቲ ኣገልግሎታትን፦** ከም ርእሰ መበል ኤርትራ፣ ኣስመራ ማእከል ፖለቲካ፣ ኤኮኖሚ፣ ባህሊን ትምህርትን እያ። ሓደ ካብቶም ቀንዲ መሳንቲ ኣገልግሎታት ናይ መንገዲ መጓዓዝታን ናይ መእተዊ (Tourism) ዕድልን እያ።\n\nብሓፈስ፣ ኣስመራ ታሪኽን ዘመናዊነትን (Modernity) ብጥዕሚ ዝተሓዋወሰ፣ ውብይ ከምኡውን ናይ ታሪኽ መዘክር ዘለዋ ከተማ እያ።",
+      "score": null
+    },
+    {
+      "model": "gemma-4-fast",
+      "language": "ti",
+      "item": "ti-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ንሓደ ተመሃራይ ንፈተና ንምግዳም ዝሕግዙ ሰለስተ ኣገደስቲ ምኽርታት እዞም ስንተ እዮም፦\n\n**1. ቀደም ብሉጽ መደብ ምውጻእ (Planning and Scheduling):**\nፈተና ጥራይ ዘይኮነስ፣ ኩሎም ዝሰካምቲ ትምህርትታት ብዝተፈላለየ መዓልታት ክትጅምር ኣለካ። ብሓደ መዓልቲ ኩሉ ክትምሃር ከይፈተና፣ መደብ (Timetable) ኣውጽእ። እቲ ዘይተረኽበካ ወይ ዘይተረዲኻዮ ትምህርቲ ዝያዳ ግዜ ክትህቦ ኣለካ። እዚ ድማ ዓቕሚኻ ብዝተኣማመነ ኣገባብ ክትጥቀመሉ ይሕግዘካ እዩ።\n\n**2. ንመረዳዳእ ዝኸውን ኣገባብ ምጥቃም (Active Learning):**\nመጽሓፍ ክትብጽሕ ጥራይ ኣይኹን፤ እቲ ዝተማሃርካዮ ነገር ንዓኻ ክትገልጾ፣ ንመጽሓፍ ክትሓትት፣ ወይ ድማ ንትምህርቲ መሓዙ (Notes) ክትቅራእ ሞክৰ። ብተወሳኺ፣ ነቲ ዝተማሃርካዮ ነገር ንመሓዙ ወይ ንጓዶኻ ክትገልጾ ምፍታን፣ እቲ ትምህርቲ ኣብ ኣእምሮኻ ብጥንካሪ ክሰፍርን ክትረድኦን ይሕግዘካ እዩ።\n\n**3. ነቲ ዝሓደሱ ዓይነት ሕቶታት ምፍታን (Practice with Past Papers):**\nካብ ዝተሓደሱ ዓመታት ዝወጽኡ ናይ ፈተና ሕቶታት (Past Papers) ምፍታን ኣዝዩ ኣገዳሲ እዩ። እዚ ድማ፦\n*   እቲ ዓይነት ሕቶታት ከመይ ከም ዝመጽእ ክትፈልጥ ይሕግዘካ።\n*   ከመይ Her የከም እተለኣኽ (Time Management) ክትለማመድ ይሕግዘካ።\n*   ከመይ Her ከም እትጽሕፍን ክትመልስን ርእስኻ ክትፈትኖ ይሕግዘካ እዩ።\n\n**ተወሳኺ ምኽሪ፦** ብዝተፈላለየ ሰዓታት ክትምሃር ከለኻ ንምዕንኻዕ፣ ብዝበለጸ ዝተኣማመነ ድቃቐላ (Sleep)፣ ንጹህ መግቢ፣ ከምኡውን ካብ መሳርሒታት መተሓታታ (ስልኪን ሶሻል ሚድያን) ርእስካ ምጽባይ ኣይትረስዕ።\n\n**በርታዕ!**",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "A",
+      "score": 0
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "አ assistanceዎ በጣም አመሰግናለሁ።",
+      "scriptOk": true,
+      "score": 0.478
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ገበያው ጧት ላይ ቀድሞ ይከፈታል።",
+      "scriptOk": true,
+      "score": 0.352
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እናቴ ቤት ነች።",
+      "scriptOk": true,
+      "score": 0.469
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ይህ 얼마 ነው?",
+      "scriptOk": true,
+      "score": 0.156
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "የኢትዮጵያ ቡና ሥነ ሥርዓት ከባህላዊው የቡና አበቦች ጋር የተያያዘ ጥልቅ እና አከባቢ የሆነ ሥርዓት ነው። ዋና ዋናዎቹ ክፍሎች የሚከተሉት ናቸው፡\n\n*   **ቡና መምረጥ እና ማጠበቅ:** አረንጓዴ ቡናዎችን በእጅ ይመርጡ፣ ያነቁ እና ያጸዱ።\n*   **ቡና ማጠበቅ:** ቡናዎቹን በሙቀት ላይ በማብሰል ይሸፈናሉ።\n*   **ቡና መገልበጥ:** ቡናው በሶስት ዙሮች ይፈላል። ሦስቱም ዙሮች ልዩ ስሞች አሏቸው፡\n    *   **አበል (Abol):** የመጀመሪያው ዙር፣ ቀለል ያለ እና ቀጭን።\n    *   **ቶና (Tona):** ሁለተኛው ዙር፣ ኃይል ያለው።\n    *   **በረካ (Bereka):** ሶስተኛው ዙር፣ በጣም ኃይል ያለው እና የበሰለ።\n*   **ቡና ማገልገል:** ቡናው በአነስተኛ ኩባያዎች (ሲኒ) ይቀርባል። ብዙውን ጊዜ ከቡና ጋር ፖፕ ኮርን ወይም ቂጣ ይበላሉ።\n*   **ቡና ሥነ ሥርዓት ማከናወን:** ቡናውን ማገልገል ብቻ ሳይሆን፣ አንድን ሰው ማክበር እና ማህበራዊ ግንኙነትን ለማሳደግ ያለበት ሥርዓት ነው።\n*   **ቡና ማቃጠል:** ቡናው በከሰል ላይ በሚቀጣጠል ማዕድ ላይ ይቃጠላል። ይህንን ሂደት ያከናውነው ሰው \"ቡና ተዋህዶ\" ይባላል።\n\nይህ ሥርዓት በኢትዮጵያ ውስጥ ከብዙ ዘመን በፊት እንደጀመረ ይታስባል። በብዙዎቹ የኢትዮጵያ ባህሎች ውስጥ ቡና የሰዎች መካከል ያለውን ግንኙነት የሚያጠናክር እና አንድነትን የሚፈጥር አካል ነው።",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ጤፍ ለኢትዮጵያ በጣም አስፈላጊ የሆነው በሦስት ምክንያቶች፡-\n\n*   **የምግብ ዋስትና:** ጤፍ በአብዛኛው የኢትዮጵያ ህዝብ ዋና ምግብ ነው። \"ኢንጀራ\" እና \"ቂጣ\" የመሰሉ ባህላዊ ምግቦች ከጤፍ ይዘጋጃሉ።\n*   **የገንዘብ ምንጭ:** ጤፍ ለብዙ ኢትዮጵያውያን ገበያ ላይ በማውጣት ገንዘብ የማግኘት ዋስትና ነው።\n*   **የአፈር ጥበቃ:** ጤፍ በአፈር ውስጥ ያሉትን ንጥረ ነገሮች በማሻሻል እና አፈርን በማጠንከር የግብርና ምርታማነትን ለመጠበቅ ይረዳል፡፡",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "አዲስ አበባ፣ የኢትዮጵያ రాజధానిና ትልቁ ከተማ፣ በአፍሪካ ትልቅ ዲፕሎማቲክ ማዕከል ናት። ከተማዋ በ1886 ዓ. ም. በንጉሥ ምናልክ ተመሠረች። አዲስ አበባ በቆንጆቹ የአትክልት ስፍራዎች፣ በታሪክ በተሸፈኑ ቦታዎችና በባህላዊ ምግብዎቿ የምትታወቅ ሲሆን፣ የአፍሪካ ህብረት (AU) እና የኢኮኖሚ ኮሚሽን ለአፍሪካ (UNECA) መቀመጫም ጭምር ናት። ከተማዋ ልዩ የሆኑ ባህሎችና እምነቶች መገኛ ስትሆን፣ ለጉብኝተኞች ማራኪ ቦታ ነች።",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "am",
+      "item": "am-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "እርግጥ ነው፣ ለፈተና ለመዘጋጀት አንድ ተማሪ ሊጠቀምባቸው የሚችላቸው ሶስት ምክሮች እነሆ፡-\n\n1.  **የፈተና ጊዜን አስቀምጡ እና ተከተሉ።** ፈተናውን ለመዘጋጀት ጊዜን መድበው፣የማተነተን ጊዜዎችን ጨምሮ በዕለት ተዕለት እንቅስቃሴዎ ውስጥ ያስገቡ። ይህ በፈተናው ቀን ከመጨነቅ ይከላከላል፣ እናም በቂ ጊዜ ውስጥ ሁሉንም ነገር ለመማር ያስችላል።\n2.  **የማህተም ጽሑፎችዎን ይከልከሉ።** በፈተናው ላይ የሚኖሩትን ጽሑፎችዎን በደንብ ይከልከሉ። ዋና ዋና ጽሑፎችን በመርምር ላይ በማድረግ እና በግልጽ በማስታወስ፣ ፈተናን በተመለከተ በራስዎ ላይ እምነት ሊኖራችሁ ይችላል።\n3.  **በቂ እንቅል ይተኛሉ እና ጤናማ ይኑሩ።** ፈተናን ለማዘጋጀት ብዙ ጊዜ መስጠት አስፈላጊ ቢሆንም በቂ እንቅል መተኛት እና ጤናማ ምግብ መመገብ እውን ለማድረግ በጣም አስፈላጊ ነው። ይህ በአዕምሮዎ ላይ ትኩረት እንዲያደርጉ፣ እናም ፈተናውን በተሻለ ሁኔታ ለማከናወን ይረዳዎታል።\n\nእነዚህ ምክሮች በፈተናው ላይ ለመታገል እና በምርጫዎ ላይ እምነት እንዲኖራችሁ ይረዱዎታል።",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-mcq-11",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "አመሰግናለሁ እዚኸ። (Ameseginalehu ezihke.)",
+      "scriptOk": false,
+      "score": 0
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ንMarket ኣሎዶ? (N'market allo do?) \n\nAlternatively:\n\nሱቁ ኣብ ክንዲ ኣሎ? (Suqu ab kindi allo?) - More common/natural phrasing.",
+      "scriptOk": false,
+      "score": 0
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣመኺ ኣብ ቤት ኣላ።",
+      "scriptOk": true,
+      "score": 0.134
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣቱም ስንክልჷ?",
+      "scriptOk": true,
+      "score": 0.042
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a beautiful day.",
+      "scriptOk": true,
+      "score": 0.463
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I am very tired.",
+      "scriptOk": true,
+      "score": 0.094
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "ኣብ ኢትዮጵያ ስርዓት ቡና ብሓቂ ባህላዊ ኣዝማድ እዩ። ኣብቲ ስርዓት ቡና፣ ቡና ኣይኮነን ኣብኣውራታት ይገልበጥ። ኣብ ኣውራታት ብሓቂ ኣሰራር ይሃልው፡\n\n1.  **ቡና ኣጸናጽዖ** - ቡና ኣብ ሓደ ማይ ጸናጽዖ ይበልዕ።\n2.  **ቡና መጸሓፍ** - ቡና ብኣውራታት ተሓድስ ይነብር።\n3.  **ቡና ኣንጸር** - ኣብ ኣውራታት ቡና ይሓድስ።\n4.  **ቡና ኣበሃል** - ኣብ ኣውራታት ቡና ይሓድስ።\n\nኣብ ኩሉ ኣውራታት ብሓቂ ኣሰራር ክህልወን ይግብኣ። ብሓቂ ኣሰራር ኣብ ማይ፣ ኣይስክሬም፣ ወይ ኣልጋብ ሓድስ ይሓድስ።",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ንሓደ ንእሽቶ ድኳን ክኸፍት ዝደሊ ሰብ ሰለስተ ምኽርታት ንክህቦ እዩ:\n\n1.  **ንመይዲብ ጽቡቕ ኣተገባብረ:** ኣብ ሓድነት ዝተፈላለዩ ነገራት ክበፅሑ ከምኡውን ኣብ ኣተገባብራቶም ጽቡቕ ኣተገባብረ ክህልወካ ኣሎ። ኣብ መንጎ ሸማኸተታት (customers) ሓድሕድ ኣብ ኣተገባብራቶም ኣይተሓድቡን። ኣብ ኣተገባብራቶም ሓድሕድ ሓይሊ ክህልወካ ኣሎ።\n\n2.  **ንመዋእል ሓሳብታት ብሓቂ ኣንጻር:** ኣብ ሓድነት ሓሳባት ኣሎ። ሓሳብታት ኣብ ኩሉ ሓላፍነት ኣንጻር። ኣተገባብራቶም ሓይሊ ኣይህልወን። ኣብ ኩሉ ሓላፍነት ሓሳብታት ኣንጻር።\n\n3.  **ንሸማኸተታት ብህላዌ ተቐበል:** ኣብ ሓድነት ሸማኸተታት ኣሎ። ሸማኸተታት ብህላዌ ተቐበል። ኣብ ኣተገባብራቶም ሓድሕድ ሓይሊ ክህልወካ ኣሎ። ኣብ ኩሉ ሓላፍነት ሓሳብታት ኣንጻር።",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ኣስመራ ከተማ ኣብ ሰሜናዊት ኢትዮጵያ (ኣብ ቀይሕ ባሕሪ ክልል) ኣሎት። ኣብ 2,325 ሜትር (7,628 ጫማ) ከባቢ ከባቢ ተሃኒጽታ ኣሎ።\n\n**ካብ ሓጺር መግለጺታት:**\n\n*   **ተኽልላይ:** ኣብ 1889 ተመሓይሽታ፣ ኣብ 1990ታት ኣብኣ UNESCO ኣብ ዘለዎ ኣርኪቲክተር ዝተሓተተት።\n*   **ባህሊ:** ኣስመራ ኣብ ሓጺር ሸውዓተ ከባቢታት (sub-zones) ተፈልያ።\n*   **ናይ ፖለቲካ ኣገባብ:** ኣብ ቀይሕ ባሕሪ ክልል ኣሎት።\n*   **ሳልሳይ ኣህጉራዊ ጸገም:** ኣብ ኣፍሪካ ኣስመራ ኣብ ሓደገኛ ኣይነተን ጸገማት ኣሎ።\n*   **ኣየር:** ኣብ ኣስመራ ኣየርን ጸሓይን ብሓቂ ይነብር።\n*   **ህዝቢ:** ኣብ 2023 ከባቢ 1,000,000 ህዝቢ ኣላ።\n*   **ቀልታዊ ባህሊ:** ኣብ ከተማ ኣስመራ ብሓቂ መነጋገራት ናይ ኣሰራሓት ሓቂ ኣሎ።\n*   **ትሕዝያን ፖለቲካ:** ኣብ 2023 ኣብ ኣስመራ ፖለቲካዊ ጸገም ኣሎ።\n\nኣስመራ ኣብ ኢትዮጵያ ብኣብነት ኣይኮነን።",
+      "score": null
+    },
+    {
+      "model": "sea-lion",
+      "language": "ti",
+      "item": "ti-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ኣብ ፈተና ክዳሎ ንሓደ ተመሃራይ ክሕግዘኦ ዝኽእል ሰለስተ ምኽርታት እነሆ፡\n\n1.  **ንዘተመሃሮ ነገርታት ክርአ፡** ፈተና ክቐርብ ከም ዘሎ ኣብ ገማት ኣይትረኽብ። ኣብ ፈተና ክዳሎ ክሕግዘካ ኣብ ትሕቲ ዝርዝርታት ትሕዝ ብምዃን ኣተማምዖ።\n    *   **ን መዓስ ይውድብ?** ኣብ ፈተና ብኸመይ ትሰማዕ?\n    *   **ኣብ ክንዲ ሓደ ሓደ ጽሑፍ ተጠቀም።** ኣብ ፈተና ጽሑፍ ተጠቀም።\n    *   **ኣብ ፈተና ክንዲ ሓደ ሓደ ጽሑፍ ኣይትሰማዕ።** ኣብ ፈተና ጽሑፍ ኣይትሰማዕ።\n2.  **ንፈተና ክንዲ ሓደ ሓደ ጽሑፍ ተጠቀም።** ኣብ ፈተና ክንዲ ሓደ ሓደ ጽሑፍ ተጠቀም። ኣብ ፈተና ጽሑፍ ተጠቀም።\n3.  **ንፈተና ክንዲ ሓደ ሓደ ጽሑፍ ኣይትሰማዕ።** ኣብ ፈተና ጽሑፍ ኣይትሰማዕ።\n\nእዚ ኣሰራሓታት ንተመሃራይ ብሓቂ ንፈተና ክዳሎ ክሕግዝዎን ኣብ ትምህርታዊ ሓላፍነት ክሕግዝዎን ይኽእል።",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "D",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A.",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "Answer: B",
+      "picked": null,
+      "correct": "B",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A)",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D)",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "Answer: D",
+      "picked": null,
+      "correct": "D",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "Answer: D",
+      "picked": null,
+      "correct": "D",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D)",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D)",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "በጣም አመሰግኩልኝ ለእርስዎ እርዳታ።",
+      "scriptOk": true,
+      "score": 0.435
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ገበያው ጠዋት ይከፈታል።",
+      "scriptOk": true,
+      "score": 0.663
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እናቴ 집 ላይ ናት።",
+      "scriptOk": true,
+      "score": 0.228
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ስንት ነው ይሄ?",
+      "scriptOk": true,
+      "score": 0.493
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "የኢትዮጵያ የቡና ስነ-ስርዓት የኢትዮጵያ ባህል ዋነኛ አካል ነው። አረቡያንን ተከትሎ ቡና መጠጣት በኢትዮጵያ የመጀመሪያ መሆኑን የሚያመላክቱ ማጣቀሻዎች አሉ። የቡና ዘር በኢትዮጵያ ተመንጨው ከነዚህ አረቦች በፊት ኢትዮጵያውያን ቡናን መጠጣት እንደጀመሩ ይጠቁማል።\n\nየኢትዮጵያ የቡና ሥነ-ስርዓት ከ350 ዓመታት በላይ የቆየ ሲሆን በአገሪቱ ደቡብ-ምዕራብ ክፍል ከሚገኘው ከካፌ የቡና ተክል ጀምሮ እስከ ኢትዮጵያ ቤቶች እና ካፌዎች ድረስ የቡና አዘገጃጀብ እና የመጠጣት ዘዴዎችን ያጠቃልላል። የኢትዮጵያ ቡና ሥነ-ስርዓት አካል የሆነው ጓራ (ከአረቢኛ ቋንቋ፡ ቃሕዋዕ - ቡና) በአጠቃላይ ሦስት ደረጃዎችን ያቀፈ ነው። እነዚህም፡-\n\n1. የቡና ፍሬዎችን ማዘጋጀትና ማቅጠን\n2. ቡናውን በእጃቸው የተሠራውን ሳይንሳይ (ከአረቢኛ ቋንቋ፡ ṣanāy - ሳይንሳይ) ወይም የቡና ማንኪያ በመጠቀም በጄብራ (ከአረቢኛ ቋንቋ፡ ḍabrā - ድብሬ) ማብሰል\n3. ቡናውን ከማንኪያ ጋር በተቀላቀለ ቅቤ (ለቡና ቅቤ) እና ጨው (አንዳንድ ጊዜ ቅመም) ጋር መጠጣት ወይም አብዛኛውን ጊዜ ከጣፋጭ ጋር መጠጣት ይሆናል።\n\nብዙውን ጊዜ ጓራ ከተጋበዙ እንግዶች ጋር በተለይም በበዓላት ወቅት ይዘጋጃል። ጓራ ብዙውን ጊዜ ከተጠበሰ ስጋ ጋር አብሮ ይቀርብል። በአንዳንድ ክልሎች ግን ጓራ ከጣፋጭ ምግቦች ጋር ይቀርብላል። በአንዳንድ የኢትዮጵያ ክፍሎች ቡና ከማንኛውም ምግብ ጋር ሊቀርብ ይችላል። ለምሳሌ በጎጃም እና በቤንሻንግል-ጉምዝ ክልሎች ቡና ከጣፋጭ ምግቦች ጋር ሲቀርብ በሌሎች ክልሎች ግን ከመጠበስ ስጋ ጋር ሊቀርብ ይችላል።\n\nበአማራ ክልል ደግሞ ቡና ከጣፋጭ ጋር ብቻ ሳይሆን ከሰብስብ (ሰባሲብ) ጋርም ይቀርብላል። ሰብስብ ማለት በስንዴ ወይም በገብስ ዱቄት የተሠራ ሲሆን በአንዳንድ ጊዜ ደግሞ ከገብስ ብቻ ይሠራል። ሰብስብን ለማዘጋጀት አንድ እፍኝ የገብስ ወይም የስንዴ ዱቄት ወስደው አንድ እፍኝ የውሃ ይቀላቀሉታል። ከዚያም ድብሩን እስኪሆን ድረስ ይደበድባሉ። ድብሩን ትንሽ አፍልሰውታል ከዚያም ትንሽ ጨው እና ቅመም (አንዳንድ ጊዜ ቤኪንግ ፓውደር) ይጨምሩታል። ከዚያም ድብሩን በትልቅ ጎድጓዳ ውስጥ አፍስለው ከዚያም ትንሽ በርበሬ እና ቅቤ ይጨምሩታል። ሰብስቡን ከቡና ጋር ሲጠጡት አንድ ማንኪያ ሰብስብ ወስደው በቡና ውስጥ ሰጥረው ይጠጣሉት።",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ጤፍ ለኢትዮጵያ በጣም አስፈላጊ ነው ምክንያቱም፡-\n\n1. **የምግብ ዋስትና**፡- ጤፍ በኢትዮጵያ ውስጥ በጣም ዋነኛ የምግብ ምንጭ ነው። ከጥንት ጀምሮ ኢትዮጵያውያን ጤፍን በስፋት ለምግብነት ሲጠቀሙበት የቆዩ ሲሆን በአሁኑ ጊዜም ጤፍ የኢትዮጵያውያን ዋነኛ ምግብ ነው።\n\n2. **የኢኮኖሚ አስተዋጽዖ**፡- ጤፍ ለብዙ ኢትዮጵያውያን ትልቅ የገቢ ምንጭ ነው። የጤፍ ምርትና ንግድ በርካታ ሰዎችን በተለይም በገጠር አካባቢዎች ለኑሮአቸው አስተዋጽዖ ያደርጋል።\n\n3. **ባህላዊ ጠቀሜታ**፡- ጤፍ በኢትዮጵያ ባህል ውስጥ ልዩ ቦታ አለው። ኢንጄራ ከጤፍ ዱቄት የሚዘጋጅ ሲሆን ይህም የኢትዮጵያ ባህላዊ ምግብ ነው። በተጨማሪም ጤፍ በኢትዮጵያዊያን ማህበራዊ ስብሰባዎችና በዓላት ላይም ጠቃሚ ሀላፊነት አለው።",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "አዲስ አበባ የኢትዮጵያ ዋና ከተማ ናት። በአፍሪካ ህብረት ድርጅት ውስጥ አዲስ አበባ የአፍሪካ ዋና ከተማ ተብላለች። ከተማዋ 25 የመዲና ቢሮዎች መቀመጫ ናት። ከተማዋ  የአፍሪካ ህብረት ዋና መsecretariat መቀመጫ ናት ይህም በአህጉሪቱ 54 አባል መንግስታት የተመሰረተ ድርጅት ነው። ከተማዋ  የተመሰረተችው በ1887 ዓ.ም. ነበር። ከተማዋ የብዙ ታሪካዊ ቦታዎች መኖሪያ ናት ለምሳሌ የራስ ተፈሪ መኖሪያ ቤት  እና የቀዳማዊ ኃይለ ሥላሴ ቤተ መንግስት  ናቸው። ከተማዋ የአንበሳ ሐይል  የተባለ የመዝናኛ ስፍራ አለው። ከተማዋ  የብዙ ዩኒቨርሲቲዎች  እና የምርምር ተቋማት  አላት። ከተማዋ  የአለም አቀፍ የአየር መንገድ  አላት። ከተማዋ የብዙ  የውጭ አገራት  ኤምባሲዎች  አላት። ከተማዋ  የብዙ  ዓለም አቀፍ ድርጅቶች  ቢሮዎች  አላት። ከተማዋ  የብዙ  የንግድ  ድርጅቶች  እና የኢንዱስትሪ  ድርጅቶች  አላት። ከተማዋ  የብዙ  የገበያ  ማዕከላት  አላት። ከተማዋ  የብዙ  የሆቴል  ሰንሰለቶች  አላት። ከተማዋ  የብዙ  የምግብ  ተቋማት  አላት። ከተማዋ  የብዙ  የመዝናኛ  ተቋማት  አላት። ከተማዋ  የብዙ  የስፖርት  ተቋማት  አላት። ከተማዋ  የብዙ  የባህል  ተቋማት  አላት። ከተማዋ  የብዙ  የትምህርት  ተቋማት  አላት። ከተማዋ  የብዙ  የጤና  ተቋማት  አላት። ከተማዋ  የብዙ  የመኖሪያ  አካባቢዎች  አላት። ከተማዋ  የብዙ  የመንገድ  አውታሮች  አላት። ከተማዋ  የብዙ  የግብርና  ተቋማት  አላት። ከተማዋ  የብዙ  የኢንዱስትሪ  አካባቢዎች  አላት። ከተማዋ  የብዙ  የንግድ  አካባቢዎች  አላት። ከተማዋ  የብዙ  የፋይናንስ  ተቋማት  አላት። ከተማዋ  የብዙ  የኢንሹራንስ  ተቋማት  አላት። ከተማዋ  የብዙ  የሎጂስቲክስ  ተቋማት  አላት። ከተማዋ  የብዙ  የቴክኖሎጂ  ተቋማት  አላት። ከተማዋ  የብዙ  የፈጠራ  ተቋማት  አላት። ከተማዋ  የብዙ  የስራ  እድሎች  አላት። ከተማዋ  የብዙ  የኑሮ  ደረጃዎች  አላት። ከተማዋ  የብዙ  የህዝብ  ብዛት  አላት። ከተማዋ  የብዙ  የቋንቋ  ተናጋሪዎች  አላት። ከተማዋ  የብዙ  የሃይማኖት  ተከታዮች  አላት። ከተማዋ  የብዙ  የባህል  ልምዶች  አላት። ከተማዋ  የብዙ  የምግብ  ልምዶች  አላት። ከተማዋ  የብዙ  የበዓል  ቀናት  አላት። ከተማዋ  የብዙ  የስፖርት  ቡድኖች  አላት። ከተማዋ  የብዙ  የሙዚቃ  ቡድኖች  አላት። ከተማዋ  የብዙ  የቲያትር  ቡድኖች  አላት። ከተማዋ  የብዙ  የኪነጥበብ  ቡድኖች  አላት። ከተማዋ  የብዙ  የስነጽሁፍ  ቡድኖች  አላት። ከተማዋ  የብዙ  የፊልም  ቡድኖች  አላት። ከተማዋ  የብዙ  የቴሌቪዥን  ቡድኖች  አላት። ከተማዋ  የብዙ  የሬዲዮ  ቡድኖች",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "am",
+      "item": "am-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "1. አስቀድሞ ማዘጋጀት፡- አስቀድሞ ማዘጋጀት በጣም አስፈላጊ ነው። ስለዚህ ጉዳይ ተማሪዎች ከፈተናው በፊት በተደረገ ማዘጋጀት የተሻለ ውጤም ማስመዝገብ እንደሚችሉ ማወቅ አለባቸው።\n\n2. መርሃ ግብር ማዘጋጀት፡- ተማሪዎች የትምህርት መርሃ ግብር ማዘጋጀት አለባቸው። በዚህም  አማካኝነት ትምህርት የማጥናት ግዜያቸውን በተሻለ ሁኔታ ማስተዳደር ይችላሉ።\n\n3. በተረጋጋ አካባቢ ማጥናት፡- ተማሪዎች በተረጋጋ አካባቢ ውስጥ  ማጥናት አለባቸው። በዚህም አማካኝነት ትኩረትአቸውን ሳይከፋፈሉ በተሻለ ሁኔታ ማጥናት ይችላሉ። በተጨማሪም  በቀኑ ውስጥ በማንኛውም ጊዜ ትምህርት  የማጥናት ልምድ ሊኖራቸው ይገባል።",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-01",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-02",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "D",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-03",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "Answer: C",
+      "picked": null,
+      "correct": "C",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-04",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A.",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-05",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-06",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "D",
+      "picked": "D",
+      "correct": "D",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-07",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "B",
+      "picked": "B",
+      "correct": "B",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-08",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "A",
+      "picked": "A",
+      "correct": "A",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-09",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C",
+      "picked": "C",
+      "correct": "B",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-10",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "Answer: B",
+      "picked": null,
+      "correct": "B",
+      "score": 0
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-mcq-11",
+      "type": "mcq",
+      "reviewed": false,
+      "response": "C)",
+      "picked": "C",
+      "correct": "C",
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-tr-01",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ስላስቲ ዶበለን",
+      "scriptOk": true,
+      "score": 0.035
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-tr-02",
+      "type": "translate",
+      "reviewed": false,
+      "response": "ኣየትኾይ እዩ ገበያ?",
+      "scriptOk": true,
+      "score": 0.06
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-tr-03",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እንቴይ ኣት ናይ ኤንታ እዩ።",
+      "scriptOk": true,
+      "score": 0.053
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-tr-04",
+      "type": "translate",
+      "reviewed": false,
+      "response": "እኣኽራ ይኸውስ ኣሎ?",
+      "scriptOk": true,
+      "score": 0.04
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-tr-05",
+      "type": "translate",
+      "reviewed": false,
+      "response": "Today is a good day.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-tr-06",
+      "type": "translate",
+      "reviewed": false,
+      "response": "I want to drink water.",
+      "scriptOk": true,
+      "score": 1
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-open-01",
+      "type": "open",
+      "reviewed": false,
+      "response": "ቡና (Coffea) ከሰቡ ምዕራብ ኢትዮጵያ የመጣ የቡና ተክል እና ከዛም የተሰራ መጠጥ ስም ነው። በአፍሪካና በእስያ አንዳንድ ክፍሎች የሚገኘው የቡና ተክል ኤቨርግሪን ቁጥቋጦ ወይም ትንሽ ዛፍ ሲሆን። የቡና ፍሬዎች ቀይ ወይም ቢጫ ሲሆኑ ዘሮች ደግሞ ቡናማ ቀለም አላቸው። ዘሮቹ 10-15% ካፌይን ስላላቸው, ከቡና ተክል ዘሮች የተሰራ ቡና, ካፌይን የያዙ መጠጦች ዋነኛ ምንጭ ነው። \n\nቡና ከአልኮሆልና ከሻይ በኋላ በዓለም ላይ ሦስተኛውን ደረጃ የሚይዝ በጣም ተወዳጅ መጠጥ ነው። በአለም አቀፍ ንግድ ውስጥ ከሁሉም የግብርና ምርቶች በስተቀር ሁለተኛ ደረጃ ላይ የሚገኝ ሲሆን ከዘይት ዘሮች በኋላ ሁለተኛው በጣም የተገበያየው ምርት ነው። \n\nበኢትዮጵያ የቡና ምርት ከ250,000 እስከ 500,000 ቶን በዓመት ሲሆን በአብዛኛው ከደቡብ ክልፍ፣ ጋሌቻ፣ ሐረር፣ ጅጅጋ፣ ቦንጋ፣ ቡታጃር፣ ዲምቱ፣ ቆጵራ፣ ወላይታ፣ ጋፋር፣ ሙገር፣ ሶኮቱ፣ ቡሬ፣ ሞጆ፣ ሽሸኔ፣ ሰማራ፣ ደብረ ማርቆስ፣ ቆጣ፣ አንከበር፣ ወዘተ.\n\nበኢትዮጵያ ቡና በብዙ ዓይነቶች ይመረታል። ከእነዚህም ውስጥ አንዳንዶቹን ስሞች ከዚህ በታች ማየት ይቻላል።\n\n    አረቢካ ቡና\n    ሮቡስታ ቡና\n    ኤስኤል-ዘጠኝ ቡና\n    ማራጎጊፕ ቡና\n    ዳታ ቡና\n    ካቲሞ ቡና\n    ዊልሰን ቡና\n    ጃታ ቡና\n    ሃይሎ ቡና\n    ካብሉስ ቡና\n    ቡሪ ቡና\n    ሮንዶ ቡና\n    ሊበርቲ ቡና\n    ቱርፌዛ ቡና\n    ዲላ ቡና\n    ሳንባታ ቡና\n    ሶልያና ቡና\n    ሜይ ፍራንቼስኮ ቡና\n    ሃሚቶን ቡና\n    ሃርማን ቡና\n    ሮዝማታ ቡና\n    ሮንጋ ቡና\n    ሮቻ ቡና\n    ሮቻ ዲላ ቡና\n    ሮቻ ኮንሶ ቡና\n    ሮቻ ጋፋር ቡና\n    ሮቻ ሞጆ ቡና\n    ሶኮቱ ቡና\n    ሶኮታና ቡና\n    ሶኮታና ኦሮሞ ቡና\n    ሶኮታና ሶማሌ ቡና\n    ሶኮታና ቨርጂኒያ ቡና\n    ሶኮታና ዲላ ቡና\n    ሶኮታና ጋሌቻ ቡና\n    ጋሌቻ ቡና\n    ጋሌቻ ኦሮሞ ቡና\n    ጋሌቻ ቨርጂኒያ ቡና\n    ጋሌቻ ዲምቱ ቡና\n    ጋሌቻ ሞጆ ቡና\n    ጋሌቻ ሶኮቱ ቡና\n    ጋሌቻ ዲላ ቡና\n    ጋሌቻ ጋፋር ቡና\n    ጋሌቻ ቡታጃር ቡና\n    ጋሌቻ ቦንጋ ቡና\n    ጋሌቻ ወላይታ ቡና\n    ጋሌቻ ቆጵራ ቡና\n    ጋሌቻ ሰማራ ቡና\n    ጋሌቻ ደብረ ማርቆስ ቡና\n    ጋሌቻ አንከበር ቡና\n    ጋሌቻ ቆጣ ቡና\n    ጋሌቻ ሙገር ቡና\n    ጋሌቻ ሽሸኔ ቡና\n    ጋሌቻ ኮንሶ ቡና\n    ጋሌቻ ጅጅጋ ቡና\n    ጋሌቻ ሐረር ቡና\n    ጋሌቻ ሳማራ ቡና\n    ጋሌቻ ደቡብ ቡና\n    ጋሌቻ ምዕራብ ቡና\n    ጋሌቻ ሰሜን ቡና\n    ጋሌቻ ምስራቅ ቡና\n    ጋሌቻ አፋር ቡና\n    ጋሌቻ ኦጋዴን ቡና\n    ጋሌቻ ትግራይ ቡና\n    ጋሌቻ አማ하라 ቡና\n    ጋሌቻ ጉራጌ ቡና\n    ጋሌቻ ሐላባ ቡና\n    ጋሌቻ ቦጋ ቡና",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-open-02",
+      "type": "open",
+      "reviewed": false,
+      "response": "ሰብ ኣብ ሓደ ድኳን ምኽርታት ዝኸፈት ከም ዝኽፈት እሞ ዝበለጠ ምኽርታት ኣለዎ። እዚ ሰብ ሓደ ንእሽቶ ድኳን ክኸፍት ዝደሊ ሰብ ሰለስተ ምኽርታት ሃቦ ማለት እሞ ኣብቲ ሓደ ድኳን ክኸፍት ዝደለ ሰብ እሱ 3 ምኽርታት ኣለዎ ማለት ኮይኑ።",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-open-03",
+      "type": "open",
+      "reviewed": false,
+      "response": "ኣስመራ  ኤርትራዊት ዋና ከተማን ትበዝብዘን እዋን ትንሽ ናት። ኣስመራ ከ ၁ሚሊየን  ብዛት ህዝቢ ኣላት። ኣስመራ ኣብ ኤርትራ ኦባ ኦብ ቀይድ ኣብ  ከባቢ  ከተማ ትንቀሳቀሳ ኣላ። ከተማ ኣስመራ ከ 1930-1940  ዘመን  ኣስመራ ኣብ ኢጣልያዊ ቅኝ ግዛት ስር ተኣላ ኣብ እቶ ጊዜ  ዘመናዊ ከተማ  ሆነ። ከተማ ኣስመራ ኣብ  ከሰን  ኣፍሪካ  ቀዳማይ  ከተማ  ሆነ  እተሰን  መሰረት  ሆነ  ብቻ  ኣለች።\n\nኣስመራ ኣብ ከሰን  ኣፍሪካ  ቀዳማይ  ከተማ  ሆነ  እተሰን  መሰረት  ሆነ  ብቻ  ኣለች። ኣስመራ  ከተማ  ኣብ  ከፍታ  2,000  ሜትር  (6,600  ጫማ)  ኣላት። ኣስመራ ከተማ  ኣብ  ሰሜን  ኤርትራ  ኣብ  ግዛት  ሰሜን  ኣብ  ዞባ  ኣንሰባ  ኣላት። ኣስመራ  ከተማ  ኣብ  ኤርትራ  ኦባ  ኦብ  ቀይድ  ኣብ  ከባቢ  ከተማ  ትንቀሳቀሳ  ኣላ።\n\nኣስመራ ከተማ  ኣብ  1890  ዎቹ  ዘመን  ኣስመራ  ከተማ  ትሕነፅ  ኣለች  ከዛም  ኣስቀድሞ  ኣብ  ኦቶማን  ግዛት  ስር  ኣትነቀሳቀሳ  ኣለች። ኣብ  1882  ኣስመራ  ከተማ  ኣብ  ኢጣልያ  ቅኝ  ግዛት  ስር  ኣትነቀሳቀሳ  ኣለች። ኣብ  1930 ዎቹ  ከተማ  ኣስመራ  ዘመናዊ  ከተማ  ሆነ  ኣለች።\n\nኣስመራ  ከተማ  ኣብ  ኤርትራ  ኦባ  ኦብ  ቀይድ  ኣብ  ከባቢ  ከተማ  ትንቀሳቀሳ  ኣላ። ኣስመራ  ከተማ  ኣብ  ሰሜን  ኤርትራ  ኣብ  ግዛት  ሰሜን  ኣብ  ዞባ  ኣንሰባ  ኣላት። ኣስመራ  ከተማ  ኣብ  ከፍታ  2,000  ሜትር  (6,600  ጫማ)  ኣላት።\n\nኣስመራ ከተማ  ኣብ  ኤርትራ  ዋና  ከተማ  ኣለች። ኣስመራ  ከተማ  ኣብ  ሰሜን  ኤርትራ  ኣብ  ግዛት  ሰሜን  ኣብ  ዞባ  ኣንሰባ  ኣላት። ኣስመራ  ከተማ  ኣብ  ከፍታ  2,000  ሜትር  (6,600  ጫማ)  ኣላት።\n\nኣስመራ  ከተማ  ኣብ  1890  ዎቹ  ዘመን  ኣስመራ  ከተማ  ትሕነፅ  ኣለች  ከዛም  ኣስቀድሞ  ኣብ  ኦቶማን  ግዛት  ስር  ኣትነቀሳቀሳ  ኣለች። ኣብ  1882  ኣስመራ  ከተማ  ኣብ  ኢጣልያ  ቅኝ  ግዛት  ስር  ኣትነቀሳቀሳ  ኣለች። ኣብ  1930 ዎቹ  ከተማ  ኣስመራ  ዘመናዊ  ከተማ  ሆነ  ኣለች።\n\nኣስመራ  ከተማ  ኣብ  ኤርትራ  ዋና  ከተማ  ኣለች። ኣስመራ  ከተማ  ኣብ  ሰሜን  ኤርትራ  ኣብ  ግዛት  ሰሜን  ኣብ  ዞባ  ኣንሰባ  ኣላት። ኣስመራ  ከተማ  ኣብ  ከፍታ  2,000  ሜትር  (6,600  ጫማ)  ኣላት።\n\nኣስመ",
+      "score": null
+    },
+    {
+      "model": "llama-4-scout",
+      "language": "ti",
+      "item": "ti-open-04",
+      "type": "open",
+      "reviewed": false,
+      "response": "ሰለስተ ምኽርታት ንሓደ ተመሃራይ ንፈተና ብኸመይ ክዳሎ ከም ዘለዎ፡-\n\n1. ኣብ ሕቶታት ትኩረት ምሃብ፡- ኣብ ውኑዕ ሕቶታት ትኩረት ምሃብ ኣገዳሚ እዩ። ሕቶታት ኣንብብዎ፣ ኣእምሮኦም ኣቐምጦም እውን ክሳዕብ መልሲ ሕቶታት ኣብ ኣእምሮኦም ምርግጋጽ ኣስፈልጎም ኣሎ።\n\n2. ግዜ ምሕደብ: - ፈተና ኣብቲ ክትወስድሉ ግዜ ኣሎ ። ኣብ ፈተና ትመልስ ኣንስትዮ ግዜኡ ኣብ ምንባብ ሕቶታት፣ ምፍታሕ መልሲ፣ ምምሃብ መልሲ፣ ምሰባት መልሲ ኣብ ምጥቃስ ናብ ውጽኣት ፈተና ግዜ ምሕደብ ኣገዳሚ እዩ።\n\n3. ምምሃብ ትዛሰባት:- ትዛሰባት ምምሃብ ኣገዳሚ እዩ። ትዛሰባት ምህዳን ምኽንያት ምምሃብ ፈተና ኣብ ውጽኣት ኣብ ከባቢ  ምንጪ ሕቶታት ትዛሰባት ምምሃብ ኣገዳሚ እዩ።",
+      "score": null
+    }
+  ]
+}

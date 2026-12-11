@@ -1,26 +1,52 @@
 import type { Language } from '@/types/chat';
 
-const ETHIOPIC_SCRIPT = /[\u1200-\u137f]/;
-const AMHARIC_MARKERS =
-  /(?:\b|^)(እንዴት|ምን|ነው|ነኝ|እና|ለምን|አመሰግናለሁ|እባክህ|እባክዎ)(?:\b|$)/;
-const TIGRINYA_MARKERS =
-  /(?:\b|^)(እንታይ|እዩ|እየ|ከመይ|የቐንየለይ|በጃኻ|ኣሎ|ኣለኹ)(?:\b|$)/;
+const ETHIOPIC = /[ሀ-፿ᎀ-᎟ⶀ-⷟]/;
 
-export function detectLanguage(text: string): Language {
-  if (ETHIOPIC_SCRIPT.test(text)) {
-    if (TIGRINYA_MARKERS.test(text)) return 'Tigrinya';
-    if (AMHARIC_MARKERS.test(text)) return 'Amharic';
-    return 'Amharic';
+// Common words that are distinctive to each language. Matched as whole tokens:
+// JavaScript's \b does not work for Ge'ez script, so text is split into words.
+const TIGRINYA_WORDS = new Set([
+  'እዩ', 'እያ', 'እየ', 'ኢኻ', 'ኢኺ', 'ኢና', 'ኢዮም', 'ኣሎ', 'ኣላ', 'ኣለኹ', 'ኣለኻ', 'ኣለኺ', 'ኣለዉ', 'ኣሎኹ',
+  'የለን', 'የብለይን', 'እንታይ', 'ከመይ', 'ብኸመይ', 'ኣበይ', 'መዓስ', 'ስለምንታይ', 'ክንደይ', 'ኣየናይ', 'መን',
+  'የቐንየለይ', 'የቐንየልና', 'በጃኻ', 'በጃኺ', 'በጃኹም', 'ሎሚ', 'ጽቡቕ', 'ሕጂ', 'ኣይፋል', 'እወ', 'ንስኻ',
+  'ንስኺ', 'ንስኹም', 'ንሱ', 'ንሳ', 'ንሕና', 'ንሳቶም', 'ብዛዕባ', 'ኣብ', 'ናብ', 'ካብ', 'ምስ', 'ዘሎ',
+  'ዝኾነ', 'ሃበኒ', 'ንገረኒ', 'ግለጸለይ', 'እደሊ', 'ትደሊ', 'ደሊ', 'ክትፈልጥ', 'ኣዝዩ', 'ብጣዕሚ', 'ሰላም',
+  'ሓገዝ', 'ሓግዘኒ', 'ጽሓፍ', 'ጽሓፈለይ', 'ኣብርሃለይ',
+]);
+
+const AMHARIC_WORDS = new Set([
+  'ነው', 'ናት', 'ናቸው', 'ነኝ', 'ነህ', 'ነሽ', 'ነን', 'ናችሁ', 'አለ', 'አለች', 'አሉ', 'አለኝ', 'የለም',
+  'ምንድን', 'ምንድነው', 'ምን', 'እንዴት', 'የት', 'መቼ', 'ለምን', 'ስንት', 'የትኛው', 'ማን', 'አመሰግናለሁ',
+  'እባክህ', 'እባክሽ', 'እባክዎ', 'እባካችሁ', 'ዛሬ', 'ጥሩ', 'አሁን', 'አዎ', 'አይደለም', 'አንተ', 'አንቺ',
+  'እርስዎ', 'እሱ', 'እሷ', 'እኛ', 'እነሱ', 'ወደ', 'ጋር', 'ላይ', 'ውስጥ', 'እፈልጋለሁ', 'ትፈልጋለህ',
+  'ይችላል', 'በጣም', 'ስጠኝ', 'ንገረኝ', 'አስረዳኝ', 'ጻፍልኝ', 'እርዳኝ', 'ሰላም',
+]);
+
+/**
+ * Best guess at the language of a message. Returns undefined when Ge'ez text
+ * gives no clear Tigrinya or Amharic signal, so the model decides from the text
+ * itself instead of being forced into the wrong language.
+ */
+export function detectLanguage(text: string): Language | undefined {
+  if (!ETHIOPIC.test(text)) return 'English';
+
+  let tigrinya = 0;
+  let amharic = 0;
+
+  for (const word of text.split(/[\s፡።፣፤፥፦፧፨?!.,:;"'«»()\-]+/)) {
+    if (!word) continue;
+    if (TIGRINYA_WORDS.has(word)) tigrinya += 2;
+    if (AMHARIC_WORDS.has(word)) amharic += 2;
   }
 
-  const lower = text.toLocaleLowerCase();
-  if (/(habari|hujambo|asante|karibu|tafadhali|ni nini)/.test(lower)) return 'Swahili';
-  if (/(menene|ina kwana|na gode|don Allah|yaya)/i.test(text)) return 'Hausa';
-  if (/(kí ni|báwo|ẹ ṣé|kí ló dé|jọ̀wọ́)/i.test(text)) return 'Yoruba';
-  if (/(sawubona|unjani|ngiyabonga|yini|sicela)/.test(lower)) return 'isiZulu';
-  return 'English';
+  // Spelling habits: Tigrinya writes "a" as ኣ and uses ቐ/ኸ; Amharic writes አ.
+  tigrinya += count(text, /[ቐ-ቝ]/g) * 2; // ቐ series: Tigrinya only
+  tigrinya += count(text, /ኣ/g);
+  amharic += count(text, /አ/g);
+
+  if (tigrinya === amharic) return undefined;
+  return tigrinya > amharic ? 'Tigrinya' : 'Amharic';
 }
 
-export function usesEthiopicScript(text: string): boolean {
-  return ETHIOPIC_SCRIPT.test(text);
+function count(text: string, pattern: RegExp): number {
+  return text.match(pattern)?.length ?? 0;
 }

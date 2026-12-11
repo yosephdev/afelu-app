@@ -1,0 +1,7 @@
+// Used only by `npm run bench` to reach Workers AI through your `wrangler login`
+// session. Not deployed.
+{
+  "name": "afelu-benchmark",
+  "compatibility_date": "2026-07-24",
+  "ai": { "binding": "AI", "remote": true }
+}
