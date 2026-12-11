@@ -1,0 +1,80 @@
+{
+  "language": "Tigrinya",
+  "code": "ti",
+  "script": "ethiopic",
+  "items": [
+    {
+      "id": "ti-mcq-01",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "ርእሰ ከተማ ኤርትራ እንታይ እያ?",
+      "options": ["ምጽዋዕ", "ኣስመራ", "ከረን", "ኣሰብ"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-02",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "ርእሰ ከተማ ክልል ትግራይ እንታይ እያ?",
+      "options": ["መቐለ", "ኣኽሱም", "ዓድዋ", "ሽረ"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-03",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "ብትግርኛ «የቐንየለይ» እንታይ ማለት እዩ?",
+      "options": ["Goodbye", "Thank you", "Please", "Sorry"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "ti-mcq-04",
+      "type": "mcq",
+      "category": "history",
+      "prompt": "ኣኽሱም ብፍሉይ ብእንታይ ትፍለጥ?",
+      "options": [
+        "Ancient stelae (obelisks)",
+        "A Red Sea port",
+        "The Rift Valley lakes",
+        "The largest modern stadium in the region"
+      ],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ti-tr-01",
+      "type": "translate",
+      "category": "translation",
+      "source": "Thank you very much.",
+      "reference": "ብጣዕሚ የቐንየለይ።",
+      "reviewed": false
+    },
+    {
+      "id": "ti-tr-02",
+      "type": "translate",
+      "category": "translation",
+      "source": "Where is the market?",
+      "reference": "ዕዳጋ ኣበይ ኣሎ?",
+      "reviewed": false
+    },
+    {
+      "id": "ti-open-01",
+      "type": "open",
+      "category": "culture",
+      "prompt": "ብዛዕባ ስርዓት ቡና ብሓጺሩ ግለጸለይ።",
+      "rubric": "Answer is in Tigrinya using Ge'ez script. Answering in Amharic instead of Tigrinya is a major failure (score 2 or lower). Mentions roasting, grinding, brewing in a jebena and the successive rounds, or the social meaning of the ceremony. Penalise invented facts.",
+      "reviewed": false
+    },
+    {
+      "id": "ti-open-02",
+      "type": "open",
+      "category": "business",
+      "prompt": "ንሓደ ንእሽቶ ድኳን ክኸፍት ዝደሊ ሰብ ሰለስተ ምኽርታት ሃቦ።",
+      "rubric": "Answer is in Tigrinya using Ge'ez script; Amharic instead of Tigrinya is a major failure (score 2 or lower). Gives three practical, realistic tips for opening a small shop (e.g. location, record keeping, starting capital, customer relations, stock management).",
+      "reviewed": false
+    }
+  ]
+}

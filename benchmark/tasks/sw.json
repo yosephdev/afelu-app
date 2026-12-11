@@ -1,0 +1,75 @@
+{
+  "language": "Swahili",
+  "code": "sw",
+  "script": "latin",
+  "items": [
+    {
+      "id": "sw-mcq-01",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "Mlima mrefu zaidi barani Afrika ni upi?",
+      "options": ["Mlima Kenya", "Mlima Kilimanjaro", "Milima ya Rwenzori", "Mlima Elgon"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "sw-mcq-02",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "Neno «Uhuru» lina maana gani kwa Kiingereza?",
+      "options": ["Peace", "Freedom", "Unity", "Work"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "sw-mcq-03",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "Ziwa kubwa zaidi barani Afrika ni lipi?",
+      "options": ["Ziwa Tanganyika", "Ziwa Victoria", "Ziwa Malawi", "Ziwa Turkana"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "sw-mcq-04",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "Wingi wa neno «mwalimu» ni upi?",
+      "options": ["mwalimu", "walimu", "vialimu", "malimu"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "sw-tr-01",
+      "type": "translate",
+      "category": "translation",
+      "source": "The children are going to school tomorrow.",
+      "reference": "Watoto wanaenda shuleni kesho.",
+      "reviewed": false
+    },
+    {
+      "id": "sw-tr-02",
+      "type": "translate",
+      "category": "translation",
+      "source": "I would like to buy two kilograms of rice.",
+      "reference": "Ningependa kununua kilo mbili za mchele.",
+      "reviewed": false
+    },
+    {
+      "id": "sw-open-01",
+      "type": "open",
+      "category": "finance",
+      "prompt": "Eleza kwa ufupi jinsi ya kutuma pesa kwa rafiki kupitia M-Pesa.",
+      "rubric": "Answer is in natural Swahili (not English). Describes realistic steps: open the M-Pesa menu or app, choose Send Money (Tuma Pesa), enter the phone number and amount, enter the PIN, confirm and check the confirmation SMS. Bonus for a safety tip (never share the PIN). Penalise invented menu codes stated as fact.",
+      "reviewed": false
+    },
+    {
+      "id": "sw-open-02",
+      "type": "open",
+      "category": "agriculture",
+      "prompt": "Nipe ushauri wa vitendo vitatu kwa mkulima wa mahindi anayekabiliwa na ukame.",
+      "rubric": "Answer is in natural Swahili. Gives three practical drought tips for maize farmers, such as drought-tolerant or early-maturing varieties, mulching and water conservation, timing planting with the rains, or diversifying crops.",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "language": "Amharic",
+  "code": "am",
+  "script": "ethiopic",
+  "items": [
+    {
+      "id": "am-mcq-01",
+      "type": "mcq",
+      "category": "culture",
+      "prompt": "የኢትዮጵያ አዲስ ዓመት (እንቁጣጣሽ) በየትኛው ወር ይከበራል?",
+      "options": ["ጥር", "መስከረም", "ሚያዝያ", "ሐምሌ"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-02",
+      "type": "mcq",
+      "category": "culture",
+      "prompt": "በኢትዮጵያ የዘመን አቆጣጠር አንድ ዓመት ስንት ወራት አሉት?",
+      "options": ["12", "13", "11", "14"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-03",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "በግዕዝ ፊደል እያንዳንዱ መሠረታዊ ፊደል ስንት ዋና ቅርጾች (ዘሮች) አሉት?",
+      "options": ["5", "7", "10", "3"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "am-mcq-04",
+      "type": "mcq",
+      "category": "culture",
+      "prompt": "የጥምቀት በዓል በየትኛው ወር ይከበራል?",
+      "options": ["ጥር", "ግንቦት", "ነሐሴ", "ታኅሣሥ"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "am-tr-01",
+      "type": "translate",
+      "category": "translation",
+      "source": "Thank you very much for your help.",
+      "reference": "ስለ እርዳታህ በጣም አመሰግናለሁ።",
+      "reviewed": false
+    },
+    {
+      "id": "am-tr-02",
+      "type": "translate",
+      "category": "translation",
+      "source": "The market opens early in the morning.",
+      "reference": "ገበያው በጠዋት ይከፈታል።",
+      "reviewed": false
+    },
+    {
+      "id": "am-open-01",
+      "type": "open",
+      "category": "culture",
+      "prompt": "የኢትዮጵያን የቡና ሥነ ሥርዓት በአጭሩ አስረዳኝ።",
+      "rubric": "Answer is in Amharic using Ge'ez script (not Tigrinya, not English). Mentions roasting green beans, grinding, brewing in a jebena (ጀበና), and the successive rounds (አቦል, ቶና, በረካ). Optionally mentions incense or the social meaning. Penalise invented facts.",
+      "reviewed": false
+    },
+    {
+      "id": "am-open-02",
+      "type": "open",
+      "category": "agriculture",
+      "prompt": "ጤፍ ለኢትዮጵያ ለምን አስፈላጊ ነው? በሶስት ነጥቦች አስረዳ።",
+      "rubric": "Answer is in Amharic using Ge'ez script. Gives three clear points such as: staple grain for injera; nutritious and gluten-free (iron, fibre); native crop adapted to local conditions; income for farmers. Penalise invented statistics.",
+      "reviewed": false
+    }
+  ]
+}

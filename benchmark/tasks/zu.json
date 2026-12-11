@@ -1,0 +1,75 @@
+{
+  "language": "isiZulu",
+  "code": "zu",
+  "script": "latin",
+  "items": [
+    {
+      "id": "zu-mcq-01",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "Lithini igama elithi «Ngiyabonga» ngesiNgisi?",
+      "options": ["Hello", "Thank you", "Goodbye", "Sorry"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "zu-mcq-02",
+      "type": "mcq",
+      "category": "history",
+      "prompt": "UShaka wayeyinkosi yabaphi abantu?",
+      "options": ["AmaZulu", "AmaXhosa", "AbeSuthu", "AmaSwazi"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "zu-mcq-03",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "Yiliphi idolobha elikhulu kunawo wonke KwaZulu-Natali?",
+      "options": ["eThekwini", "uMgungundlovu", "iRichards Bay", "iNewcastle"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "zu-mcq-04",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "Uma ubingelela abantu abaningi, uthini?",
+      "options": ["Sawubona", "Sanibonani", "Hamba kahle", "Ngiyabonga"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "zu-tr-01",
+      "type": "translate",
+      "category": "translation",
+      "source": "Hello, how are you?",
+      "reference": "Sawubona, unjani?",
+      "reviewed": false
+    },
+    {
+      "id": "zu-tr-02",
+      "type": "translate",
+      "category": "translation",
+      "source": "We are going to the market tomorrow.",
+      "reference": "Siya emakethe kusasa.",
+      "reviewed": false
+    },
+    {
+      "id": "zu-open-01",
+      "type": "open",
+      "category": "culture",
+      "prompt": "Chaza ngamafuphi ukubaluleka kobuntu.",
+      "rubric": "Answer is in isiZulu (not English). Explains Ubuntu, ideally citing 'umuntu ngumuntu ngabantu', and connects it to community, mutual respect, compassion and sharing. Penalise invented history.",
+      "reviewed": false
+    },
+    {
+      "id": "zu-open-02",
+      "type": "open",
+      "category": "finance",
+      "prompt": "Nginike amathiphu amathathu okonga imali ekhaya.",
+      "rubric": "Answer is in isiZulu. Gives three practical household saving tips, such as budgeting, cutting electricity or water waste, buying in bulk, cooking at home, or joining a stokvel.",
+      "reviewed": false
+    }
+  ]
+}

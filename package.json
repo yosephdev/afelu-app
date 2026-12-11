@@ -10,7 +10,9 @@
     "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "bench": "node --env-file-if-exists=.env.local scripts/benchmark/run.mjs",
+    "bench:check": "node scripts/benchmark/run.mjs --check"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

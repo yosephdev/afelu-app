@@ -1,0 +1,16 @@
+{
+  "benchmarkVersion": "0.1.0",
+  "generatedAt": null,
+  "itemCount": 48,
+  "reviewedItems": 0,
+  "judge": null,
+  "languages": [
+    { "code": "am", "name": "Amharic" },
+    { "code": "ha", "name": "Hausa" },
+    { "code": "sw", "name": "Swahili" },
+    { "code": "ti", "name": "Tigrinya" },
+    { "code": "yo", "name": "Yoruba" },
+    { "code": "zu", "name": "isiZulu" }
+  ],
+  "models": []
+}

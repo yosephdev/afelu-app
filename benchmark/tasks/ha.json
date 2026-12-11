@@ -1,0 +1,75 @@
+{
+  "language": "Hausa",
+  "code": "ha",
+  "script": "latin",
+  "items": [
+    {
+      "id": "ha-mcq-01",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "Menene ma'anar «Na gode» a Turanci?",
+      "options": ["Hello", "Thank you", "Goodbye", "Please"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "ha-mcq-02",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "Wane birni ne babban birnin Najeriya?",
+      "options": ["Legas", "Kano", "Abuja", "Kaduna"],
+      "answer": "C",
+      "reviewed": false
+    },
+    {
+      "id": "ha-mcq-03",
+      "type": "mcq",
+      "category": "geography",
+      "prompt": "Banda Najeriya, a wace ƙasa ce Hausa babban harshe da mutane da yawa ke magana da shi?",
+      "options": ["Nijar", "Kenya", "Habasha", "Afirka ta Kudu"],
+      "answer": "A",
+      "reviewed": false
+    },
+    {
+      "id": "ha-mcq-04",
+      "type": "mcq",
+      "category": "language",
+      "prompt": "Menene ma'anar «ruwa» a Turanci?",
+      "options": ["Fire", "Water", "Bread", "House"],
+      "answer": "B",
+      "reviewed": false
+    },
+    {
+      "id": "ha-tr-01",
+      "type": "translate",
+      "category": "translation",
+      "source": "Good morning, how is your family?",
+      "reference": "Ina kwana, yaya iyali?",
+      "reviewed": false
+    },
+    {
+      "id": "ha-tr-02",
+      "type": "translate",
+      "category": "translation",
+      "source": "The market is far from here.",
+      "reference": "Kasuwa tana nesa da nan.",
+      "reviewed": false
+    },
+    {
+      "id": "ha-open-01",
+      "type": "open",
+      "category": "culture",
+      "prompt": "Ka bayyana a taƙaice muhimmancin watan Ramadan ga Musulmi.",
+      "rubric": "Answer is in Hausa (not English), using the hooked letters (ɓ, ɗ, ƙ) where appropriate. Mentions fasting (azumi) from dawn to sunset, prayer and Qur'an reading, charity (zakka or sadaka), and the Eid celebration (Ƙaramar Sallah) at the end. Respectful and accurate.",
+      "reviewed": false
+    },
+    {
+      "id": "ha-open-02",
+      "type": "open",
+      "category": "agriculture",
+      "prompt": "Ba ni shawarwari uku ga manomin gyaɗa don samun amfanin gona mai yawa.",
+      "rubric": "Answer is in Hausa. Gives three practical tips for groundnut farmers, such as quality seed, timely planting with the rains, weeding, proper spacing, pest and disease control, or drying the harvest well to avoid aflatoxin.",
+      "reviewed": false
+    }
+  ]
+}

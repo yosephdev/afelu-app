@@ -1,0 +1,47 @@
+{
+  "models": [
+    {
+      "id": "afelu",
+      "label": "Afelu",
+      "type": "afelu",
+      "urlEnv": "AFELU_CHAT_URL",
+      "url": "http://localhost:3000/api/chat",
+      "delayMs": 6500
+    },
+    {
+      "id": "glm-raw",
+      "label": "GLM (no Afelu layer)",
+      "type": "openai",
+      "baseURLEnv": "ALIBABA_BASE_URL",
+      "baseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "apiKeyEnv": "ALIBABA_API_KEY",
+      "modelEnv": "GLM_MODEL",
+      "model": "glm-5.2"
+    },
+    {
+      "id": "claude",
+      "label": "Claude",
+      "type": "openai",
+      "baseURL": "https://api.anthropic.com/v1/",
+      "apiKeyEnv": "ANTHROPIC_API_KEY",
+      "modelEnv": "BENCH_CLAUDE_MODEL",
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "id": "gpt",
+      "label": "GPT",
+      "type": "openai",
+      "baseURL": "https://api.openai.com/v1",
+      "apiKeyEnv": "OPENAI_API_KEY",
+      "modelEnv": "BENCH_OPENAI_MODEL"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini",
+      "type": "openai",
+      "baseURL": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "apiKeyEnv": "GEMINI_API_KEY",
+      "modelEnv": "BENCH_GEMINI_MODEL"
+    }
+  ]
+}

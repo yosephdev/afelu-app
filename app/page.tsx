@@ -118,6 +118,10 @@ export default function Home() {
         <Link href="/workflows" className="font-medium text-emerald-800 hover:underline">
           Afelu Workflows
         </Link>
+        <span aria-hidden="true">·</span>
+        <Link href="/leaderboard" className="font-medium text-emerald-800 hover:underline">
+          Language benchmark
+        </Link>
       </div>
       <script
         type="application/ld+json"
